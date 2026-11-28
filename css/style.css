@@ -555,3 +555,12 @@ button:focus-visible,
     font-size: 16px;
   }
 }
+
+/* Display Quran surah buttons vertically */
+.surahs {
+  grid-template-columns: 1fr !important;
+}
+
+.surah {
+  width: 100%;
+}
