@@ -488,3 +488,70 @@ button:focus-visible,
   opacity: .85;
   transform: translateY(-2px);
 }
+
+/* Premium Navigation Buttons */
+
+.adhkar-page-link,
+.back-to-quran-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  min-width: 220px;
+  margin: 25px auto;
+  padding: 15px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: .3px;
+  transition: all .3s ease;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(0,0,0,.15);
+}
+
+.adhkar-page-link {
+  color: #10251d;
+  background: linear-gradient(135deg, #f5dc91, #c9a44c, #a77b27);
+  border: 1px solid #f5dc91;
+}
+
+.adhkar-page-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 25px rgba(201,164,76,.35);
+}
+
+.back-to-quran-link {
+  color: #d8b65f;
+  background: rgba(201,164,76,.07);
+  border: 1px solid #c9a44c;
+}
+
+.back-to-quran-link:hover {
+  color: #10251d;
+  background: #c9a44c;
+  transform: translateY(-4px);
+  box-shadow: 0 9px 25px rgba(201,164,76,.25);
+}
+
+.adhkar-page-link:active,
+.back-to-quran-link:active {
+  transform: scale(.96);
+}
+
+.adhkar-page-link:focus-visible,
+.back-to-quran-link:focus-visible {
+  outline: 3px solid #f5dc91;
+  outline-offset: 5px;
+}
+
+@media (max-width: 480px) {
+  .adhkar-page-link,
+  .back-to-quran-link {
+    width: 90%;
+    min-width: 0;
+    padding: 14px;
+    font-size: 16px;
+  }
+}
