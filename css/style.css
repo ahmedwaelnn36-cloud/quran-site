@@ -141,3 +141,199 @@ footer {
   color: #e5c46b;
   margin: 5px;
 }
+
+/* ===== Mobile & Modern Design ===== */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.8;
+  background:
+    radial-gradient(ellipse at top, #123d2e 0%, #071c16 65%);
+}
+
+header {
+  position: relative;
+  padding: 28px 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+header h1 {
+  font-size: clamp(25px, 5vw, 36px);
+  letter-spacing: .5px;
+}
+
+header p {
+  font-size: 15px;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: clamp(25px, 5vw, 45px) 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,.22);
+}
+
+.hero h2 {
+  font-size: clamp(21px, 4vw, 30px);
+}
+
+.hero p {
+  font-size: clamp(16px, 3vw, 20px);
+}
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px 15px;
+}
+
+main h2 {
+  font-size: 25px;
+}
+
+.surahs {
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 150px), 1fr)
+  );
+  gap: 15px;
+}
+
+.surah {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+  transition: background .25s, transform .25s, box-shadow .25s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.surah:active {
+  transform: scale(.97);
+}
+
+.surah:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+.back {
+  min-height: 46px;
+  min-width: 110px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.back:active {
+  transform: scale(.96);
+}
+
+#surahInfo {
+  font-size: 18px;
+  line-height: 2;
+}
+
+.verses {
+  max-width: 950px;
+  margin: 20px auto;
+  padding: clamp(12px, 3vw, 25px);
+  box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+
+.verse {
+  padding: 22px 8px;
+  font-size: clamp(21px, 4vw, 27px);
+  line-height: 2.5;
+  overflow-wrap: break-word;
+}
+
+.verse-number {
+  flex-shrink: 0;
+}
+
+footer {
+  margin-top: 45px;
+  padding: 30px 15px;
+  box-shadow: 0 -5px 20px rgba(0,0,0,.15);
+}
+
+button,
+.surah {
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+.surah:focus-visible {
+  outline: 3px solid #f1d78a;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #c9a44c;
+  color: #071c16;
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  header {
+    padding: 20px 10px;
+  }
+
+  main {
+    padding: 18px 10px;
+  }
+
+  .hero {
+    margin: 18px 10px;
+    border-radius: 15px;
+  }
+
+  .surahs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .surah {
+    min-height: 75px;
+    padding: 12px 6px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+
+  .verse {
+    padding: 18px 5px;
+    line-height: 2.3;
+  }
+
+  .verses {
+    margin: 15px 0;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .surahs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+
