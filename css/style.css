@@ -337,3 +337,133 @@ button:focus-visible,
   }
 }
 
+
+/* Adhkar Section */
+#adhkarSection {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.adhkar-intro {
+  margin: 12px 0 22px;
+  color: #c9a44c;
+  font-size: 18px;
+}
+
+.adhkar-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.adhkar-category {
+  padding: 12px 18px;
+  border: 1px solid #c9a44c;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.adhkar-category.active {
+  background: #c9a44c;
+  color: #071c16;
+}
+
+.adhkar-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.adhkar-card {
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.15);
+  border: 1px solid rgba(201,164,76,.35);
+}
+
+.adhkar-text {
+  font-size: 22px;
+  line-height: 2.2;
+  margin-bottom: 15px;
+}
+
+.adhkar-source {
+  display: block;
+  margin-bottom: 15px;
+  opacity: .7;
+}
+
+.adhkar-target {
+  margin: 12px 0;
+}
+
+.adhkar-counter {
+  font-size: 26px;
+  font-weight: bold;
+  color: #c9a44c;
+  margin: 15px;
+}
+
+.adhkar-counter.completed {
+  color: #28a745;
+}
+
+.adhkar-progress {
+  height: 9px;
+  background: rgba(128,128,128,.2);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.adhkar-progress-fill {
+  height: 100%;
+  width: 0;
+  background: #c9a44c;
+  transition: width .2s;
+}
+
+.adhkar-count-button,
+.adhkar-reset {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.adhkar-count-button {
+  background: #c9a44c;
+  color: #071c16;
+}
+
+.adhkar-reset {
+  background: rgba(128,128,128,.15);
+  color: inherit;
+}
+
+.adhkar-count-button:active {
+  transform: scale(.98);
+}
+
+@media (max-width: 480px) {
+  .adhkar-list {
+    grid-template-columns: 1fr;
+  }
+
+  .adhkar-card {
+    padding: 17px;
+  }
+
+  .adhkar-text {
+    font-size: 20px;
+  }
+}
