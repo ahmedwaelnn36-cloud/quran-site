@@ -467,3 +467,24 @@ button:focus-visible,
     font-size: 20px;
   }
 }
+
+/* Adhkar page navigation */
+.adhkar-page-link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: #c9a44c;
+  color: #071c16;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  transition: .2s;
+}
+
+.adhkar-page-link:hover {
+  opacity: .85;
+  transform: translateY(-2px);
+}
