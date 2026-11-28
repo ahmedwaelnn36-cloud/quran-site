@@ -1,0 +1,76 @@
+.wallpapers-main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 15px;
+}
+
+.wallpapers-intro {
+  color: #d8c58f;
+  margin: -8px 0 25px;
+}
+
+.wallpapers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.wallpaper-card {
+  background: #103b2c;
+  border: 1px solid rgba(201,164,76,.55);
+  border-radius: 17px;
+  padding: 12px;
+  overflow: hidden;
+  box-shadow: 0 7px 22px rgba(0,0,0,.2);
+}
+
+.wallpaper-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 11px;
+  background: #071c16;
+}
+
+.wallpaper-card h3 {
+  color: #f1d78a;
+  margin: 13px 0;
+}
+
+.wallpaper-download {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #f5dc91;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #f5dc91, #c9a44c);
+  color: #10251d;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wallpaper-download:active {
+  transform: scale(.97);
+}
+
+@media (max-width: 480px) {
+  .wallpapers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .wallpaper-card {
+    padding: 8px;
+  }
+
+  .wallpaper-card h3 {
+    font-size: 14px;
+  }
+
+  .wallpaper-download {
+    padding: 10px 5px;
+    font-size: 14px;
+  }
+}
