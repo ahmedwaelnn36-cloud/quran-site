@@ -1,0 +1,274 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #061a14;
+  color: #fff;
+}
+
+.welcome-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px 85px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #174a35 0%, transparent 55%),
+    linear-gradient(145deg, #061a14, #0b3022 55%, #04140f);
+}
+
+.welcome-page::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #c9a85c55;
+  border-radius: 22px;
+  pointer-events: none;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: .6;
+  background-image:
+    radial-gradient(2px 2px at 15% 20%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 80% 15%, #fff 50%, transparent),
+    radial-gradient(2px 2px at 90% 55%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 25% 75%, #fff 50%, transparent),
+    radial-gradient(2px 2px at 70% 85%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 45% 10%, #fff 50%, transparent);
+  background-size: 280px 280px;
+  animation: starsMove 15s linear infinite;
+}
+
+.glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: #d5ad4b;
+  filter: blur(110px);
+  opacity: .12;
+}
+
+.glow-one {
+  top: 5%;
+  right: -100px;
+}
+
+.glow-two {
+  bottom: 5%;
+  left: -100px;
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  animation: welcomeAppear 1.2s ease both;
+}
+
+.moon {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 27px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid #d6b65f;
+  background: linear-gradient(145deg, #194b35, #071c14);
+  color: #edcf80;
+  font-size: 62px;
+  box-shadow: 0 0 35px #d6b65f30;
+  animation: moonGlow 3s ease-in-out infinite;
+}
+
+.welcome-label {
+  color: #d9bc76;
+  font-size: 13px;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.welcome-label span {
+  width: 30px;
+  height: 1px;
+  background: #d9bc76;
+}
+
+.welcome-content h1 {
+  font-size: clamp(27px, 7vw, 43px);
+  line-height: 1.8;
+  color: #fff;
+}
+
+.welcome-content h1 strong {
+  display: block;
+  color: #e8c976;
+  font-weight: bold;
+  text-shadow: 0 0 25px #d6b65f30;
+}
+
+.gold-line {
+  width: 90px;
+  height: 2px;
+  margin: 20px auto;
+  background: linear-gradient(90deg, transparent, #e6c779, transparent);
+}
+
+.welcome-description {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #d2ded6;
+  font-size: 15px;
+  line-height: 2.2;
+}
+
+.quran-verse {
+  margin: 30px auto;
+  padding: 20px 12px;
+  border-top: 1px solid #d6b65f55;
+  border-bottom: 1px solid #d6b65f55;
+  background: #ffffff08;
+  border-radius: 12px;
+}
+
+.quran-verse p {
+  color: #f2d993;
+  font-size: clamp(18px, 5vw, 25px);
+  line-height: 1.9;
+}
+
+.quran-verse small {
+  display: block;
+  margin-top: 12px;
+  color: #c5cfc8;
+}
+
+.verse-decoration {
+  display: block;
+  color: #d6b65f;
+  font-size: 20px;
+  margin: 5px;
+}
+
+.start-button {
+  width: min(100%, 260px);
+  margin: 28px auto;
+  padding: 16px 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+  color: #152519;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50px;
+  background: linear-gradient(120deg, #b99548, #f5dfa0, #c5a04e);
+  box-shadow: 0 7px 30px #d6b65f35;
+  transition: .3s;
+}
+
+.start-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #d6b65f65;
+}
+
+.start-arrow {
+  font-size: 24px;
+}
+
+.welcome-features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.welcome-features span {
+  padding: 10px 13px;
+  border: 1px solid #d6b65f55;
+  border-radius: 30px;
+  color: #e8d49b;
+  background: #ffffff08;
+  font-size: 12px;
+}
+
+.bottom-decoration {
+  position: absolute;
+  bottom: 27px;
+  z-index: 2;
+  color: #c5b783;
+  text-align: center;
+  font-size: 12px;
+}
+
+.bottom-decoration span {
+  color: #d6b65f;
+  margin-right: 5px;
+}
+
+@keyframes welcomeAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes moonGlow {
+  0%, 100% {
+    box-shadow: 0 0 25px #d6b65f20;
+  }
+  50% {
+    box-shadow: 0 0 45px #d6b65f55;
+  }
+}
+
+@keyframes starsMove {
+  from { transform: translateY(0); }
+  to { transform: translateY(-30px); }
+}
+
+@media (max-width: 400px) {
+  .welcome-page {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .welcome-features {
+    gap: 7px;
+  }
+
+  .welcome-features span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
