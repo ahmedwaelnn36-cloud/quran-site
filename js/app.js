@@ -5,6 +5,48 @@ const surahTitle = document.getElementById("surahTitle");
 const surahInfo = document.getElementById("surahInfo");
 const verses = document.getElementById("verses");
 const backButton = document.getElementById("backButton");
+const searchInput = document.getElementById("surahSearch");
+const clearSearch = document.getElementById("clearSearch");
+
+let allSurahs = [];
+
+function normalizeArabic(text) {
+  return text
+    .replace(/[\u064B-\u065F\u0670]/g, "")
+    .replace(/[أإآ]/g, "ا")
+    .replace(/ى/g, "ي")
+    .trim()
+    .toLowerCase();
+}
+
+function renderSurahs(list) {
+  surahs.innerHTML = "";
+
+  if (list.length === 0) {
+    surahs.textContent = "لا توجد سورة بهذا الاسم أو الرقم.";
+    return;
+  }
+
+  list.forEach(surah => {
+    const div = document.createElement("div");
+    div.className = "surah";
+
+    const name = document.createElement("h3");
+    name.textContent = surah.name;
+
+    const count = document.createElement("p");
+    count.textContent = `${surah.numberOfAyahs} آية`;
+
+    const type = document.createElement("small");
+    type.textContent =
+      surah.revelationType === "Meccan" ? "مكية" : "مدنية";
+
+    div.append(name, count, type);
+    div.addEventListener("click", () => openSurah(surah.number));
+
+    surahs.appendChild(div);
+  });
+}
 
 async function loadSurahs() {
   try {
@@ -12,27 +54,8 @@ async function loadSurahs() {
     if (!response.ok) throw new Error("Failed");
 
     const result = await response.json();
-    surahs.innerHTML = "";
-
-    result.data.forEach(surah => {
-      const div = document.createElement("div");
-      div.className = "surah";
-
-      const name = document.createElement("h3");
-      name.textContent = surah.name;
-
-      const count = document.createElement("p");
-      count.textContent = `${surah.numberOfAyahs} آية`;
-
-      const type = document.createElement("small");
-      type.textContent =
-        surah.revelationType === "Meccan" ? "مكية" : "مدنية";
-
-      div.append(name, count, type);
-      div.addEventListener("click", () => openSurah(surah.number));
-
-      surahs.appendChild(div);
-    });
+    allSurahs = result.data;
+    renderSurahs(allSurahs);
 
   } catch (error) {
     surahs.textContent = "تعذر تحميل السور. تأكد من الإنترنت.";
@@ -87,6 +110,23 @@ backButton.addEventListener("click", () => {
   surahSection.hidden = false;
   document.getElementById("hero").hidden = false;
   window.scrollTo(0, 0);
+});
+
+searchInput.addEventListener("input", () => {
+  const query = normalizeArabic(searchInput.value);
+
+  const filtered = allSurahs.filter(surah =>
+    normalizeArabic(surah.name).includes(query) ||
+    String(surah.number).includes(query)
+  );
+
+  renderSurahs(filtered);
+});
+
+clearSearch.addEventListener("click", () => {
+  searchInput.value = "";
+  renderSurahs(allSurahs);
+  searchInput.focus();
 });
 
 loadSurahs();
