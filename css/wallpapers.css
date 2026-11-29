@@ -17,7 +17,7 @@
 
 .wallpaper-card {
   background: #101827;
-  border: 1px solid rgba(201,164,76,.55);
+  border: 1px solid rgba(141,185,232,.55);
   border-radius: 17px;
   padding: 12px;
   overflow: hidden;
@@ -193,11 +193,11 @@
 .wallpaper-card {
   position: relative;
   padding: 12px;
-  border: 1px solid rgba(229,199,121,.28);
+  border: 1px solid rgba(141,185,232,.28);
   border-radius: 21px;
   background: linear-gradient(
     145deg,
-    rgba(24,76,53,.92),
+    rgba(29,43,64,.92),
     rgba(5,31,21,.97)
   );
   box-shadow:
@@ -209,7 +209,7 @@
 
 .wallpaper-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(229,199,121,.75);
+  border-color: rgba(141,185,232,.75);
   box-shadow: 0 18px 40px rgba(0,0,0,.35);
 }
 
@@ -252,13 +252,13 @@
   border-radius: 14px;
   background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
   color: #101827;
-  box-shadow: 0 7px 20px rgba(207,169,87,.15);
+  box-shadow: 0 7px 20px rgba(141,185,232,.15);
   transition: transform .25s, box-shadow .25s;
 }
 
 .wallpaper-download:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(207,169,87,.28);
+  box-shadow: 0 10px 25px rgba(141,185,232,.28);
 }
 
 .wallpaper-categories {
@@ -267,7 +267,7 @@
 }
 
 .wallpaper-category {
-  border: 1px solid rgba(229,199,121,.4);
+  border: 1px solid rgba(141,185,232,.4);
   border-radius: 14px;
   background: linear-gradient(145deg,#101827,#101827);
   color: #8DB9E8;
@@ -283,7 +283,7 @@
   border-color: #8DB9E8;
   background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
   color: #101827;
-  box-shadow: 0 6px 20px rgba(207,169,87,.2);
+  box-shadow: 0 6px 20px rgba(141,185,232,.2);
 }
 
 .wallpaper-load-more {
@@ -291,13 +291,13 @@
   border-radius: 15px;
   background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
   color: #101827;
-  box-shadow: 0 8px 25px rgba(207,169,87,.18);
+  box-shadow: 0 8px 25px rgba(141,185,232,.18);
   transition: .25s ease;
 }
 
 .wallpaper-load-more:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(207,169,87,.3);
+  box-shadow: 0 12px 30px rgba(141,185,232,.3);
 }
 
 .wallpaper-category:focus-visible,

@@ -383,7 +383,7 @@ button:focus-visible,
   padding: 22px;
   border-radius: 16px;
   box-shadow: 0 5px 20px rgba(0,0,0,.15);
-  border: 1px solid rgba(201,164,76,.35);
+  border: 1px solid rgba(141,185,232,.35);
 }
 
 .adhkar-text {
@@ -519,12 +519,12 @@ button:focus-visible,
 
 .adhkar-page-link:hover {
   transform: translateY(-4px);
-  box-shadow: 0 9px 25px rgba(201,164,76,.35);
+  box-shadow: 0 9px 25px rgba(141,185,232,.35);
 }
 
 .back-to-quran-link {
   color: #8DB9E8;
-  background: rgba(201,164,76,.07);
+  background: rgba(141,185,232,.07);
   border: 1px solid #8DB9E8;
 }
 
@@ -532,7 +532,7 @@ button:focus-visible,
   color: #101827;
   background: #8DB9E8;
   transform: translateY(-4px);
-  box-shadow: 0 9px 25px rgba(201,164,76,.25);
+  box-shadow: 0 9px 25px rgba(141,185,232,.25);
 }
 
 .adhkar-page-link:active,
@@ -911,7 +911,7 @@ body.menu-open {
   --text-main: #f7f4e9;
   --text-muted: #bdcbbf;
   --glass: rgba(255,255,255,.045);
-  --gold-border: rgba(216,185,108,.28);
+  --gold-border: rgba(141,185,232,.28);
 }
 
 html {
@@ -920,7 +920,7 @@ html {
 
 body {
   background:
-    radial-gradient(ellipse at 50% -10%, rgba(32,105,69,.35), transparent 55%),
+    radial-gradient(ellipse at 50% -10%, rgba(141,185,232,.12), transparent 55%),
     radial-gradient(circle at 100% 50%, rgba(191,153,72,.07), transparent 30%),
     var(--emerald-deep);
   color: var(--text-main);
@@ -965,7 +965,7 @@ header p {
   border: 1px solid var(--gold-border);
   border-radius: 28px;
   background:
-    radial-gradient(ellipse at center,rgba(34,105,67,.5),transparent 75%),
+    radial-gradient(ellipse at center,rgba(141,185,232,.12),transparent 75%),
     linear-gradient(145deg,#101827,#101827);
   box-shadow: 0 20px 55px #0005,inset 0 0 45px #8DB9E808;
 }
@@ -1064,7 +1064,7 @@ main h2 {
   border: 1px solid var(--gold-border);
   border-radius: 18px;
   background:
-    linear-gradient(145deg,rgba(25,83,55,.95),rgba(7,34,24,.98));
+    linear-gradient(145deg,rgba(29,43,64,.95),rgba(16,24,39,.98));
   color: var(--gold-light);
   box-shadow: 0 8px 24px #0003;
   transition: .3s ease;
@@ -1086,13 +1086,13 @@ main h2 {
 
 .verse {
   color: #f7edcf;
-  border-bottom: 1px solid rgba(216,185,108,.16);
+  border-bottom: 1px solid rgba(141,185,232,.16);
 }
 
 .verse-number {
   color: var(--gold-light);
   border-color: var(--gold);
-  background: rgba(216,185,108,.08);
+  background: rgba(141,185,232,.08);
 }
 
 .back {
@@ -1146,7 +1146,7 @@ footer a {
 }
 
 .side-menu-links a:hover {
-  background: rgba(216,185,108,.1);
+  background: rgba(141,185,232,.1);
   border-color: var(--gold-border);
   transform: translateX(-4px);
 }
@@ -1209,11 +1209,11 @@ footer a {
   max-width: 1050px;
   margin: 30px auto;
   padding: 25px 18px;
-  border: 1px solid rgba(229,199,121,.22);
+  border: 1px solid rgba(141,185,232,.22);
   border-radius: 24px;
   background: linear-gradient(
     145deg,
-    rgba(20,67,45,.65),
+    rgba(29,43,64,.65),
     rgba(4,29,19,.82)
   );
   box-shadow: 0 15px 40px rgba(0,0,0,.2);
@@ -1222,7 +1222,7 @@ footer a {
 #adhkarSection h2 {
   color: #8DB9E8;
   line-height: 1.8;
-  text-shadow: 0 0 20px rgba(229,199,121,.15);
+  text-shadow: 0 0 20px rgba(141,185,232,.15);
 }
 
 .adhkar-intro {
@@ -1236,7 +1236,7 @@ footer a {
 }
 
 .adhkar-category {
-  border: 1px solid rgba(229,199,121,.35);
+  border: 1px solid rgba(141,185,232,.35);
   border-radius: 14px;
   background: linear-gradient(145deg,#101827,#101827);
   color: #8DB9E8;
@@ -1253,7 +1253,7 @@ footer a {
   background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
   color: #101827;
   border-color: #8DB9E8;
-  box-shadow: 0 7px 22px rgba(207,169,87,.18);
+  box-shadow: 0 7px 22px rgba(141,185,232,.18);
 }
 
 .adhkar-list {
@@ -1262,7 +1262,7 @@ footer a {
 
 .adhkar-card {
   padding: 22px 18px;
-  border: 1px solid rgba(229,199,121,.25);
+  border: 1px solid rgba(141,185,232,.25);
   border-radius: 19px;
   background: linear-gradient(
     145deg,
@@ -1274,7 +1274,7 @@ footer a {
 }
 
 .adhkar-card:hover {
-  border-color: rgba(229,199,121,.55);
+  border-color: rgba(141,185,232,.55);
   transform: translateY(-2px);
 }
 
@@ -1307,7 +1307,7 @@ footer a {
 .adhkar-progress-fill {
   border-radius: 20px;
   background: linear-gradient(90deg,#8DB9E8,#8DB9E8);
-  box-shadow: 0 0 12px rgba(229,199,121,.3);
+  box-shadow: 0 0 12px rgba(141,185,232,.3);
 }
 
 .adhkar-count-button,
@@ -1323,7 +1323,7 @@ footer a {
 }
 
 .adhkar-reset {
-  border: 1px solid rgba(229,199,121,.4);
+  border: 1px solid rgba(141,185,232,.4);
   background: rgba(255,255,255,.06);
   color: #8DB9E8;
 }
