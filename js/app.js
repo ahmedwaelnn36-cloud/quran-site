@@ -1,5 +1,6 @@
 const surahs = document.getElementById("surahs");
 const reader = document.getElementById("reader");
+const homePageLinks = document.getElementById("homePageLinks");
 const surahSection = document.getElementById("surahSection");
 const surahTitle = document.getElementById("surahTitle");
 const surahInfo = document.getElementById("surahInfo");
@@ -64,6 +65,7 @@ async function loadSurahs() {
 
 async function openSurah(number) {
   surahSection.hidden = true;
+  if (homePageLinks) homePageLinks.hidden = true;
   document.getElementById("hero").hidden = true;
   reader.hidden = false;
   verses.textContent = "جاري تحميل الآيات...";
@@ -108,6 +110,7 @@ async function openSurah(number) {
 backButton.addEventListener("click", () => {
   reader.hidden = true;
   surahSection.hidden = false;
+  if (homePageLinks) homePageLinks.hidden = false;
   document.getElementById("hero").hidden = false;
   window.scrollTo(0, 0);
 });
