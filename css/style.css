@@ -1450,3 +1450,58 @@ button:focus-visible,
 }
 
 /* END UNIFIED SKY BLUE BUTTONS */
+
+/* =====================================
+   PREMIUM NAVY & SKY BLUE QURAN THEME
+===================================== */
+
+/* Search Bar */
+.surah-search {
+  background: linear-gradient(135deg, #1D2B40, #101827);
+  border: 1px solid #8DB9E8;
+  box-shadow: 0 10px 30px #0005, 0 0 15px #8DB9E815;
+}
+
+.surah-search input {
+  color: #FFFFFF;
+}
+
+.surah-search input::placeholder {
+  color: #B9D7F5;
+}
+
+/* Surah Cards */
+.surah {
+  background: linear-gradient(145deg, #1D2B40, #101827);
+  border: 1px solid #8DB9E8;
+  color: #B9D7F5;
+  box-shadow: 0 8px 25px #0005, 0 0 12px #8DB9E810;
+}
+
+.surah h3 {
+  color: #B9D7F5;
+}
+
+.surah p {
+  color: #8DB9E8;
+}
+
+.surah small {
+  color: #B9D7F5;
+}
+
+.surah:hover {
+  background: linear-gradient(145deg, #263D59, #17243A);
+  border-color: #B9D7F5;
+  box-shadow: 0 12px 30px #0006, 0 0 22px #8DB9E830;
+  transform: translateY(-5px);
+}
+
+/* Quran Verses */
+.verses {
+  background: linear-gradient(145deg, #1D2B40, #101827);
+  border: 1px solid #8DB9E8;
+  color: #B9D7F5;
+}
+
+/* END PREMIUM NAVY & SKY BLUE QURAN THEME */
