@@ -1364,3 +1364,89 @@ footer a {
 }
 
 /* END PREMIUM ADHKAR DESIGN */
+
+/* =====================================
+   UNIFIED SKY BLUE BUTTONS
+===================================== */
+
+.menu-toggle,
+.menu-close,
+#clearSearch,
+#backButton,
+.back,
+.surah-search button {
+  border: 1px solid #8DB9E8;
+  background: linear-gradient(135deg,#8DB9E8,#6FA4D8);
+  color: #101827;
+  font-weight: bold;
+  box-shadow: 0 5px 18px #8DB9E825;
+  transition: all .25s ease;
+}
+
+.menu-toggle {
+  border-radius: 15px;
+  box-shadow: 0 5px 22px #8DB9E840;
+}
+
+.menu-toggle:hover,
+.menu-close:hover,
+#clearSearch:hover,
+#backButton:hover,
+.back:hover,
+.surah-search button:hover {
+  background: linear-gradient(135deg,#B9D7F5,#8DB9E8);
+  box-shadow: 0 7px 24px #8DB9E850;
+  transform: translateY(-2px);
+}
+
+.menu-toggle:active,
+.menu-close:active,
+#clearSearch:active,
+#backButton:active,
+.back:active,
+.surah-search button:active {
+  transform: scale(.96);
+}
+
+.side-menu-links a {
+  border: 1px solid #8DB9E830;
+  background: linear-gradient(135deg,#1D2B40,#101827);
+  color: #B9D7F5;
+  border-radius: 13px;
+  transition: all .25s ease;
+}
+
+.side-menu-links a:hover {
+  background: linear-gradient(135deg,#8DB9E8,#527BA8);
+  color: #101827;
+  border-color: #B9D7F5;
+  transform: translateX(-4px);
+}
+
+.side-menu-header h2,
+.side-menu-footer {
+  color: #8DB9E8;
+}
+
+.back-to-quran-link,
+.adhkar-page-link {
+  background: linear-gradient(135deg,#8DB9E8,#6FA4D8);
+  color: #101827;
+  border: 1px solid #B9D7F5;
+  box-shadow: 0 6px 20px #8DB9E825;
+}
+
+.back-to-quran-link:hover,
+.adhkar-page-link:hover {
+  background: linear-gradient(135deg,#B9D7F5,#8DB9E8);
+  color: #101827;
+}
+
+button:focus-visible,
+.side-menu-links a:focus-visible,
+.back-to-quran-link:focus-visible {
+  outline: 3px solid #B9D7F5;
+  outline-offset: 4px;
+}
+
+/* END UNIFIED SKY BLUE BUTTONS */
