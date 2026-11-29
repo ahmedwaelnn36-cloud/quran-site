@@ -5,7 +5,7 @@
 }
 
 body {
-  background: #071c16;
+  background: #101827;
   color: #fff;
   font-family: Arial, sans-serif;
   text-align: center;
@@ -13,12 +13,12 @@ body {
 
 header {
   padding: 25px 10px;
-  background: #0d3528;
-  border-bottom: 2px solid #c9a44c;
+  background: #101827;
+  border-bottom: 2px solid #8DB9E8;
 }
 
 header h1 {
-  color: #e5c46b;
+  color: #8DB9E8;
   margin-bottom: 10px;
 }
 
@@ -29,13 +29,13 @@ header p {
 .hero {
   margin: 25px 15px;
   padding: 35px 15px;
-  background: linear-gradient(145deg, #164c38, #09251c);
-  border: 1px solid #c9a44c;
+  background: linear-gradient(145deg, #101827, #101827);
+  border: 1px solid #8DB9E8;
   border-radius: 18px;
 }
 
 .hero h2 {
-  color: #f1d78a;
+  color: #8DB9E8;
   margin-bottom: 20px;
   line-height: 2;
 }
@@ -47,7 +47,7 @@ header p {
 
 .hero span {
   display: block;
-  color: #e5c46b;
+  color: #8DB9E8;
   margin-top: 15px;
 }
 
@@ -56,7 +56,7 @@ main {
 }
 
 main h2 {
-  color: #e5c46b;
+  color: #8DB9E8;
   margin-bottom: 20px;
 }
 
@@ -67,25 +67,25 @@ main h2 {
 }
 
 .surah {
-  background: #103b2c;
-  border: 1px solid #a98a3f;
+  background: #101827;
+  border: 1px solid #8DB9E8;
   padding: 20px 10px;
   border-radius: 12px;
-  color: #f5df9c;
+  color: #8DB9E8;
   cursor: pointer;
   transition: .3s;
 }
 
 .surah:hover {
-  background: #1d6246;
+  background: #1D2B40;
   transform: translateY(-3px);
 }
 
 footer {
   margin-top: 35px;
   padding: 25px 10px;
-  background: #0d3528;
-  color: #e5c46b;
+  background: #101827;
+  color: #8DB9E8;
   line-height: 2;
 }
 
@@ -94,8 +94,8 @@ footer {
 }
 
 .back {
-  background: #c9a44c;
-  color: #071c16;
+  background: #8DB9E8;
+  color: #101827;
   border: none;
   padding: 12px 20px;
   border-radius: 10px;
@@ -105,24 +105,24 @@ footer {
 }
 
 #surahInfo {
-  color: #e5c46b;
+  color: #8DB9E8;
   margin: 15px;
 }
 
 .verses {
   margin: 20px 0;
   padding: 15px;
-  background: #103b2c;
-  border: 1px solid #c9a44c;
+  background: #101827;
+  border: 1px solid #8DB9E8;
   border-radius: 15px;
 }
 
 .verse {
   padding: 20px 8px;
-  border-bottom: 1px solid #42644d;
+  border-bottom: 1px solid #1D2B40;
   font-size: 23px;
   line-height: 2.3;
-  color: #f5e6b5;
+  color: #8DB9E8;
 }
 
 .verse:last-child {
@@ -131,14 +131,14 @@ footer {
 
 .verse-number {
   display: inline-flex;
-  border: 1px solid #c9a44c;
+  border: 1px solid #8DB9E8;
   border-radius: 50%;
   width: 32px;
   height: 32px;
   align-items: center;
   justify-content: center;
   font-size: 14px;
-  color: #e5c46b;
+  color: #8DB9E8;
   margin: 5px;
 }
 
@@ -154,7 +154,7 @@ body {
   overflow-x: hidden;
   line-height: 1.8;
   background:
-    radial-gradient(ellipse at top, #123d2e 0%, #071c16 65%);
+    radial-gradient(ellipse at top, #101827 0%, #101827 65%);
 }
 
 header {
@@ -273,13 +273,13 @@ button,
 
 button:focus-visible,
 .surah:focus-visible {
-  outline: 3px solid #f1d78a;
+  outline: 3px solid #8DB9E8;
   outline-offset: 4px;
 }
 
 ::selection {
-  background: #c9a44c;
-  color: #071c16;
+  background: #8DB9E8;
+  color: #101827;
 }
 
 /* Small screens */
@@ -346,7 +346,7 @@ button:focus-visible,
 
 .adhkar-intro {
   margin: 12px 0 22px;
-  color: #c9a44c;
+  color: #8DB9E8;
   font-size: 18px;
 }
 
@@ -360,7 +360,7 @@ button:focus-visible,
 
 .adhkar-category {
   padding: 12px 18px;
-  border: 1px solid #c9a44c;
+  border: 1px solid #8DB9E8;
   border-radius: 12px;
   background: transparent;
   color: inherit;
@@ -368,8 +368,8 @@ button:focus-visible,
 }
 
 .adhkar-category.active {
-  background: #c9a44c;
-  color: #071c16;
+  background: #8DB9E8;
+  color: #101827;
 }
 
 .adhkar-list {
@@ -405,12 +405,12 @@ button:focus-visible,
 .adhkar-counter {
   font-size: 26px;
   font-weight: bold;
-  color: #c9a44c;
+  color: #8DB9E8;
   margin: 15px;
 }
 
 .adhkar-counter.completed {
-  color: #28a745;
+  color: #2878D0;
 }
 
 .adhkar-progress {
@@ -424,7 +424,7 @@ button:focus-visible,
 .adhkar-progress-fill {
   height: 100%;
   width: 0;
-  background: #c9a44c;
+  background: #8DB9E8;
   transition: width .2s;
 }
 
@@ -441,8 +441,8 @@ button:focus-visible,
 }
 
 .adhkar-count-button {
-  background: #c9a44c;
-  color: #071c16;
+  background: #8DB9E8;
+  color: #101827;
 }
 
 .adhkar-reset {
@@ -476,8 +476,8 @@ button:focus-visible,
   margin: 20px auto;
   padding: 14px 24px;
   border-radius: 12px;
-  background: #c9a44c;
-  color: #071c16;
+  background: #8DB9E8;
+  color: #101827;
   text-decoration: none;
   font-weight: bold;
   text-align: center;
@@ -512,9 +512,9 @@ button:focus-visible,
 }
 
 .adhkar-page-link {
-  color: #10251d;
-  background: linear-gradient(135deg, #f5dc91, #c9a44c, #a77b27);
-  border: 1px solid #f5dc91;
+  color: #101827;
+  background: linear-gradient(135deg, #8DB9E8, #8DB9E8, #8DB9E8);
+  border: 1px solid #8DB9E8;
 }
 
 .adhkar-page-link:hover {
@@ -523,14 +523,14 @@ button:focus-visible,
 }
 
 .back-to-quran-link {
-  color: #d8b65f;
+  color: #8DB9E8;
   background: rgba(201,164,76,.07);
-  border: 1px solid #c9a44c;
+  border: 1px solid #8DB9E8;
 }
 
 .back-to-quran-link:hover {
-  color: #10251d;
-  background: #c9a44c;
+  color: #101827;
+  background: #8DB9E8;
   transform: translateY(-4px);
   box-shadow: 0 9px 25px rgba(201,164,76,.25);
 }
@@ -542,7 +542,7 @@ button:focus-visible,
 
 .adhkar-page-link:focus-visible,
 .back-to-quran-link:focus-visible {
-  outline: 3px solid #f5dc91;
+  outline: 3px solid #8DB9E8;
   outline-offset: 5px;
 }
 
@@ -591,8 +591,8 @@ button:focus-visible,
   max-width: 650px;
   margin: 22px auto 28px;
   padding: 8px;
-  background: #0d3528;
-  border: 1px solid #c9a44c;
+  background: #101827;
+  border: 1px solid #8DB9E8;
   border-radius: 18px;
   box-shadow: 0 5px 20px rgba(0,0,0,.2);
 }
@@ -615,8 +615,8 @@ button:focus-visible,
 
 .surah-search button {
   padding: 12px 18px;
-  background: linear-gradient(135deg, #f5dc91, #c9a44c);
-  color: #10251d;
+  background: linear-gradient(135deg, #8DB9E8, #8DB9E8);
+  color: #101827;
   border: none;
   border-radius: 12px;
   font-weight: bold;
@@ -680,10 +680,10 @@ button:focus-visible,
   z-index: 1001;
   width: 45px;
   height: 45px;
-  border: 1px solid #c9a85c;
+  border: 1px solid #8DB9E8;
   border-radius: 12px;
-  background: #0d3528;
-  color: #e6c779;
+  background: #101827;
+  color: #8DB9E8;
   font-size: 30px;
   cursor: pointer;
   box-shadow: 0 4px 15px #0005;
@@ -697,8 +697,8 @@ button:focus-visible,
   height: 100dvh;
   z-index: 1003;
   padding: 25px 18px;
-  background: linear-gradient(160deg, #0d3528, #061b15);
-  border-left: 2px solid #c9a85c;
+  background: linear-gradient(160deg, #101827, #101827);
+  border-left: 2px solid #8DB9E8;
   box-shadow: -8px 0 30px #0006;
   transform: translateX(110%);
   transition: transform .3s ease;
@@ -715,18 +715,18 @@ button:focus-visible,
   justify-content: space-between;
   align-items: center;
   padding-bottom: 22px;
-  border-bottom: 1px solid #c9a85c66;
+  border-bottom: 1px solid #8DB9E866;
 }
 
 .side-menu-header h2 {
-  color: #e6c779;
+  color: #8DB9E8;
   font-size: 20px;
 }
 
 .menu-close {
-  background: #173f30;
+  background: #101827;
   color: #fff;
-  border: 1px solid #c9a85c;
+  border: 1px solid #8DB9E8;
   border-radius: 9px;
   padding: 8px 12px;
   font-size: 18px;
@@ -746,21 +746,21 @@ button:focus-visible,
   text-align: right;
   text-decoration: none;
   color: #fff;
-  background: #174433;
-  border: 1px solid #c9a85c55;
+  background: #101827;
+  border: 1px solid #8DB9E855;
   border-radius: 12px;
   transition: .2s;
 }
 
 .side-menu-links a:hover {
-  background: #245b42;
-  border-color: #e6c779;
+  background: #1D2B40;
+  border-color: #8DB9E8;
   transform: translateX(-4px);
 }
 
 .side-menu-footer {
   margin-top: 35px;
-  color: #d9bd76;
+  color: #8DB9E8;
   font-size: 13px;
 }
 
@@ -798,16 +798,16 @@ body.menu-open {
   align-items: center;
   justify-content: center;
   background:
-    radial-gradient(circle at top, #174b36 0%, transparent 55%),
-    #071c16;
+    radial-gradient(circle at top, #101827 0%, transparent 55%),
+    #101827;
 }
 
 .developer-card {
   width: 100%;
   max-width: 460px;
   padding: 35px 24px;
-  background: linear-gradient(145deg, #103b2c, #09251c);
-  border: 1px solid #c9a85c;
+  background: linear-gradient(145deg, #101827, #101827);
+  border: 1px solid #8DB9E8;
   border-radius: 24px;
   box-shadow: 0 15px 45px #0007;
   text-align: center;
@@ -820,20 +820,20 @@ body.menu-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid #c9a85c;
+  border: 2px solid #8DB9E8;
   border-radius: 50%;
-  color: #e6c779;
+  color: #8DB9E8;
   font-size: 45px;
-  background: #071c16;
+  background: #101827;
 }
 
 .developer-label {
-  color: #d8bc75;
+  color: #8DB9E8;
   font-size: 14px;
 }
 
 .developer-card h1 {
-  color: #f0d58c;
+  color: #8DB9E8;
   font-size: 30px;
   margin: 12px 0;
 }
@@ -842,7 +842,7 @@ body.menu-open {
   width: 75px;
   height: 2px;
   margin: 20px auto;
-  background: #c9a85c;
+  background: #8DB9E8;
 }
 
 .developer-card h2 {
@@ -873,15 +873,15 @@ body.menu-open {
 }
 
 .developer-whatsapp {
-  background: #168b50;
+  background: #1D2B40;
   color: white;
-  border: 1px solid #54d68a;
+  border: 1px solid #2878D0;
 }
 
 .developer-home {
-  background: #174433;
-  color: #f0d58c;
-  border: 1px solid #c9a85c;
+  background: #101827;
+  color: #8DB9E8;
+  border: 1px solid #8DB9E8;
 }
 
 .developer-whatsapp:hover,
@@ -893,8 +893,8 @@ body.menu-open {
 .developer-footer {
   margin-top: 28px;
   padding-top: 18px;
-  border-top: 1px solid #c9a85c55;
-  color: #d8bc75;
+  border-top: 1px solid #8DB9E855;
+  color: #8DB9E8;
   font-size: 13px;
 }
 
@@ -903,11 +903,11 @@ body.menu-open {
 ========================================= */
 
 :root {
-  --emerald-deep: #041710;
-  --emerald: #0b3022;
-  --emerald-light: #164b35;
-  --gold: #d8b96c;
-  --gold-light: #f3dfaa;
+  --emerald-deep: #101827;
+  --emerald: #101827;
+  --emerald-light: #101827;
+  --gold: #8DB9E8;
+  --gold-light: #8DB9E8;
   --text-main: #f7f4e9;
   --text-muted: #bdcbbf;
   --glass: rgba(255,255,255,.045);
@@ -931,7 +931,7 @@ body {
 header {
   position: relative;
   padding: 35px 15px;
-  background: linear-gradient(135deg,#09251b,#164b35,#09251b);
+  background: linear-gradient(135deg,#101827,#101827,#101827);
   border-bottom: 1px solid var(--gold-border);
   box-shadow: 0 12px 40px #0005;
 }
@@ -948,7 +948,7 @@ header::after {
 header h1 {
   color: var(--gold-light);
   font-size: clamp(27px,5vw,39px);
-  text-shadow: 0 0 25px #d8b96c35;
+  text-shadow: 0 0 25px #8DB9E835;
 }
 
 header p {
@@ -966,8 +966,8 @@ header p {
   border-radius: 28px;
   background:
     radial-gradient(ellipse at center,rgba(34,105,67,.5),transparent 75%),
-    linear-gradient(145deg,#103b2a,#061b13);
-  box-shadow: 0 20px 55px #0005,inset 0 0 45px #d8b96c08;
+    linear-gradient(145deg,#101827,#101827);
+  box-shadow: 0 20px 55px #0005,inset 0 0 45px #8DB9E808;
 }
 
 .hero::before,
@@ -1047,8 +1047,8 @@ main h2 {
   padding: 10px 17px;
   border: 1px solid var(--gold-border);
   border-radius: 12px;
-  background: linear-gradient(135deg,#d9bd79,#a88742);
-  color: #14271b;
+  background: linear-gradient(135deg,#8DB9E8,#8DB9E8);
+  color: #101827;
   font-weight: bold;
   cursor: pointer;
 }
@@ -1071,9 +1071,9 @@ main h2 {
 }
 
 .surah:hover {
-  background: linear-gradient(145deg,#246b47,#103b29);
+  background: linear-gradient(145deg,#1D2B40,#101827);
   border-color: var(--gold);
-  box-shadow: 0 12px 30px #0005,0 0 18px #d8b96c16;
+  box-shadow: 0 12px 30px #0005,0 0 18px #8DB9E816;
   transform: translateY(-5px);
 }
 
@@ -1096,14 +1096,14 @@ main h2 {
 }
 
 .back {
-  background: linear-gradient(135deg,#f1d99b,#b38e45);
-  color: #14271b;
+  background: linear-gradient(135deg,#8DB9E8,#8DB9E8);
+  color: #101827;
   border-radius: 30px;
   box-shadow: 0 6px 20px #0003;
 }
 
 footer {
-  background: linear-gradient(135deg,#09251b,#103d2b);
+  background: linear-gradient(135deg,#101827,#101827);
   border-top: 1px solid var(--gold-border);
   color: var(--gold-light);
 }
@@ -1114,16 +1114,16 @@ footer a {
 }
 
 .menu-toggle {
-  background: linear-gradient(135deg,#e5ca86,#a9843d);
-  color: #10251a;
-  border: 1px solid #f4dfa6;
+  background: linear-gradient(135deg,#8DB9E8,#8DB9E8);
+  color: #101827;
+  border: 1px solid #8DB9E8;
   box-shadow: 0 5px 20px #0005;
 }
 
 .side-menu {
   background:
-    radial-gradient(circle at top right,#194a33,transparent 50%),
-    #061a12;
+    radial-gradient(circle at top right,#101827,transparent 50%),
+    #101827;
   border-left: 1px solid var(--gold-border);
   box-shadow: -15px 0 45px #0008;
 }
@@ -1141,7 +1141,7 @@ footer a {
   background: rgba(255,255,255,.035);
   border: 1px solid transparent;
   border-radius: 13px;
-  color: #f4e6c2;
+  color: #8DB9E8;
   transition: .25s;
 }
 
@@ -1157,7 +1157,7 @@ footer a {
 }
 
 .developer-card {
-  background: linear-gradient(145deg,#103b2c,#061b13);
+  background: linear-gradient(145deg,#101827,#101827);
   border-color: var(--gold-border);
 }
 
@@ -1220,7 +1220,7 @@ footer a {
 }
 
 #adhkarSection h2 {
-  color: #f3dfa9;
+  color: #8DB9E8;
   line-height: 1.8;
   text-shadow: 0 0 20px rgba(229,199,121,.15);
 }
@@ -1238,21 +1238,21 @@ footer a {
 .adhkar-category {
   border: 1px solid rgba(229,199,121,.35);
   border-radius: 14px;
-  background: linear-gradient(145deg,#17452f,#09271b);
-  color: #f3dfa9;
+  background: linear-gradient(145deg,#101827,#101827);
+  color: #8DB9E8;
   padding: 12px 18px;
   transition: .25s ease;
 }
 
 .adhkar-category:hover {
   transform: translateY(-3px);
-  border-color: #e5c779;
+  border-color: #8DB9E8;
 }
 
 .adhkar-category.active {
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
-  border-color: #fff0bd;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
+  border-color: #8DB9E8;
   box-shadow: 0 7px 22px rgba(207,169,87,.18);
 }
 
@@ -1285,17 +1285,17 @@ footer a {
 }
 
 .adhkar-source {
-  color: #d8c58f;
+  color: #8DB9E8;
   line-height: 1.9;
 }
 
 .adhkar-target,
 .adhkar-counter {
-  color: #f3dfa9;
+  color: #8DB9E8;
 }
 
 .adhkar-counter.completed {
-  color: #b8e4bd;
+  color: #2878D0;
 }
 
 .adhkar-progress {
@@ -1306,7 +1306,7 @@ footer a {
 
 .adhkar-progress-fill {
   border-radius: 20px;
-  background: linear-gradient(90deg,#b58e45,#fff0bd);
+  background: linear-gradient(90deg,#8DB9E8,#8DB9E8);
   box-shadow: 0 0 12px rgba(229,199,121,.3);
 }
 
@@ -1317,15 +1317,15 @@ footer a {
 }
 
 .adhkar-count-button {
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
-  border: 1px solid #fff0bd;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
+  border: 1px solid #8DB9E8;
 }
 
 .adhkar-reset {
   border: 1px solid rgba(229,199,121,.4);
   background: rgba(255,255,255,.06);
-  color: #f3dfa9;
+  color: #8DB9E8;
 }
 
 .adhkar-count-button:active,
@@ -1336,7 +1336,7 @@ footer a {
 .adhkar-count-button:focus-visible,
 .adhkar-reset:focus-visible,
 .adhkar-category:focus-visible {
-  outline: 3px solid #fff0bd;
+  outline: 3px solid #8DB9E8;
   outline-offset: 4px;
 }
 

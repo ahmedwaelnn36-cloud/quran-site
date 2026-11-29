@@ -5,7 +5,7 @@
 }
 
 .wallpapers-intro {
-  color: #d8c58f;
+  color: #8DB9E8;
   margin: -8px 0 25px;
 }
 
@@ -16,7 +16,7 @@
 }
 
 .wallpaper-card {
-  background: #103b2c;
+  background: #101827;
   border: 1px solid rgba(201,164,76,.55);
   border-radius: 17px;
   padding: 12px;
@@ -30,11 +30,11 @@
   aspect-ratio: 9 / 16;
   object-fit: cover;
   border-radius: 11px;
-  background: #071c16;
+  background: #101827;
 }
 
 .wallpaper-card h3 {
-  color: #f1d78a;
+  color: #8DB9E8;
   margin: 13px 0;
 }
 
@@ -42,10 +42,10 @@
   display: block;
   width: 100%;
   padding: 13px;
-  border: 1px solid #f5dc91;
+  border: 1px solid #8DB9E8;
   border-radius: 30px;
-  background: linear-gradient(135deg, #f5dc91, #c9a44c);
-  color: #10251d;
+  background: linear-gradient(135deg, #8DB9E8, #8DB9E8);
+  color: #101827;
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
@@ -86,27 +86,27 @@
 
 .wallpaper-category {
   padding: 12px 17px;
-  border: 1px solid #c9a44c;
+  border: 1px solid #8DB9E8;
   border-radius: 30px;
-  background: #103b2c;
-  color: #f5df9c;
+  background: #101827;
+  color: #8DB9E8;
   font-weight: bold;
   cursor: pointer;
 }
 
 .wallpaper-category.active {
-  background: linear-gradient(135deg, #f5dc91, #c9a44c);
-  color: #10251d;
+  background: linear-gradient(135deg, #8DB9E8, #8DB9E8);
+  color: #101827;
 }
 
 .wallpaper-load-more {
   display: block;
   margin: 25px auto;
   padding: 14px 35px;
-  border: 1px solid #f5dc91;
+  border: 1px solid #8DB9E8;
   border-radius: 30px;
-  background: #c9a44c;
-  color: #10251d;
+  background: #8DB9E8;
+  color: #101827;
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
@@ -115,7 +115,7 @@
 .wallpaper-category:focus-visible,
 .wallpaper-load-more:focus-visible,
 .wallpaper-download:focus-visible {
-  outline: 3px solid #f5dc91;
+  outline: 3px solid #8DB9E8;
   outline-offset: 4px;
 }
 
@@ -126,7 +126,7 @@
   aspect-ratio: 9 / 16;
   overflow: hidden;
   border-radius: 11px;
-  background: #071c16;
+  background: #101827;
 }
 
 .wallpaper-image-box .wallpaper-preview {
@@ -167,7 +167,7 @@
 .wallpaper-overlay p {
   margin-top: 8px;
   font-size: 13px;
-  color: #ffe6a0;
+  color: #8DB9E8;
   text-shadow: 0 2px 5px #000;
 }
 
@@ -181,7 +181,7 @@
 }
 
 .wallpapers-intro {
-  color: #e8d8ad;
+  color: #8DB9E8;
   line-height: 2.2;
   text-align: center;
 }
@@ -215,7 +215,7 @@
 
 .wallpaper-image-box {
   border-radius: 15px;
-  background: #061a12;
+  background: #101827;
 }
 
 .wallpaper-image-box .wallpaper-preview {
@@ -233,25 +233,25 @@
 }
 
 .wallpaper-overlay h2 {
-  color: #fff0c5;
+  color: #8DB9E8;
   text-shadow: 0 3px 12px #000;
 }
 
 .wallpaper-overlay p {
-  color: #e8ce8b;
+  color: #8DB9E8;
   line-height: 1.8;
 }
 
 .wallpaper-card h3 {
-  color: #f3dfa9;
+  color: #8DB9E8;
   line-height: 1.8;
 }
 
 .wallpaper-download {
-  border: 1px solid #fff0bd;
+  border: 1px solid #8DB9E8;
   border-radius: 14px;
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
   box-shadow: 0 7px 20px rgba(207,169,87,.15);
   transition: transform .25s, box-shadow .25s;
 }
@@ -269,28 +269,28 @@
 .wallpaper-category {
   border: 1px solid rgba(229,199,121,.4);
   border-radius: 14px;
-  background: linear-gradient(145deg,#17452f,#09271b);
-  color: #f3dfa9;
+  background: linear-gradient(145deg,#101827,#101827);
+  color: #8DB9E8;
   transition: .25s ease;
 }
 
 .wallpaper-category:hover {
-  border-color: #e5c779;
+  border-color: #8DB9E8;
   transform: translateY(-2px);
 }
 
 .wallpaper-category.active {
-  border-color: #fff0bd;
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
+  border-color: #8DB9E8;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
   box-shadow: 0 6px 20px rgba(207,169,87,.2);
 }
 
 .wallpaper-load-more {
-  border: 1px solid #fff0bd;
+  border: 1px solid #8DB9E8;
   border-radius: 15px;
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
   box-shadow: 0 8px 25px rgba(207,169,87,.18);
   transition: .25s ease;
 }
@@ -303,7 +303,7 @@
 .wallpaper-category:focus-visible,
 .wallpaper-load-more:focus-visible,
 .wallpaper-download:focus-visible {
-  outline: 3px solid #fff0bd;
+  outline: 3px solid #8DB9E8;
   outline-offset: 4px;
 }
 

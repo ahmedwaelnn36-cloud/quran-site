@@ -7,7 +7,7 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #061a14;
+  background: #101827;
   color: #fff;
 }
 
@@ -21,15 +21,15 @@ body {
   justify-content: center;
   padding: 35px 20px 85px;
   background:
-    radial-gradient(ellipse at 50% 35%, #174a35 0%, transparent 55%),
-    linear-gradient(145deg, #061a14, #0b3022 55%, #04140f);
+    radial-gradient(ellipse at 50% 35%, #101827 0%, transparent 55%),
+    linear-gradient(145deg, #101827, #101827 55%, #101827);
 }
 
 .welcome-page::before {
   content: "";
   position: absolute;
   inset: 15px;
-  border: 1px solid #c9a85c55;
+  border: 1px solid #8DB9E855;
   border-radius: 22px;
   pointer-events: none;
 }
@@ -39,11 +39,11 @@ body {
   inset: 0;
   opacity: .6;
   background-image:
-    radial-gradient(2px 2px at 15% 20%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 15% 20%, #8DB9E8 50%, transparent),
     radial-gradient(2px 2px at 80% 15%, #fff 50%, transparent),
-    radial-gradient(2px 2px at 90% 55%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 90% 55%, #8DB9E8 50%, transparent),
     radial-gradient(2px 2px at 25% 75%, #fff 50%, transparent),
-    radial-gradient(2px 2px at 70% 85%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 70% 85%, #8DB9E8 50%, transparent),
     radial-gradient(2px 2px at 45% 10%, #fff 50%, transparent);
   background-size: 280px 280px;
   animation: starsMove 15s linear infinite;
@@ -54,7 +54,7 @@ body {
   width: 220px;
   height: 220px;
   border-radius: 50%;
-  background: #d5ad4b;
+  background: #8DB9E8;
   filter: blur(110px);
   opacity: .12;
 }
@@ -86,16 +86,16 @@ body {
   justify-content: center;
   align-items: center;
   border-radius: 50%;
-  border: 1px solid #d6b65f;
-  background: linear-gradient(145deg, #194b35, #071c14);
-  color: #edcf80;
+  border: 1px solid #8DB9E8;
+  background: linear-gradient(145deg, #101827, #101827);
+  color: #8DB9E8;
   font-size: 62px;
-  box-shadow: 0 0 35px #d6b65f30;
+  box-shadow: 0 0 35px #8DB9E830;
   animation: moonGlow 3s ease-in-out infinite;
 }
 
 .welcome-label {
-  color: #d9bc76;
+  color: #8DB9E8;
   font-size: 13px;
   letter-spacing: 2px;
   display: flex;
@@ -108,7 +108,7 @@ body {
 .welcome-label span {
   width: 30px;
   height: 1px;
-  background: #d9bc76;
+  background: #8DB9E8;
 }
 
 .welcome-content h1 {
@@ -119,16 +119,16 @@ body {
 
 .welcome-content h1 strong {
   display: block;
-  color: #e8c976;
+  color: #8DB9E8;
   font-weight: bold;
-  text-shadow: 0 0 25px #d6b65f30;
+  text-shadow: 0 0 25px #8DB9E830;
 }
 
 .gold-line {
   width: 90px;
   height: 2px;
   margin: 20px auto;
-  background: linear-gradient(90deg, transparent, #e6c779, transparent);
+  background: linear-gradient(90deg, transparent, #8DB9E8, transparent);
 }
 
 .welcome-description {
@@ -142,14 +142,14 @@ body {
 .quran-verse {
   margin: 30px auto;
   padding: 20px 12px;
-  border-top: 1px solid #d6b65f55;
-  border-bottom: 1px solid #d6b65f55;
+  border-top: 1px solid #8DB9E855;
+  border-bottom: 1px solid #8DB9E855;
   background: #ffffff08;
   border-radius: 12px;
 }
 
 .quran-verse p {
-  color: #f2d993;
+  color: #8DB9E8;
   font-size: clamp(18px, 5vw, 25px);
   line-height: 1.9;
 }
@@ -162,7 +162,7 @@ body {
 
 .verse-decoration {
   display: block;
-  color: #d6b65f;
+  color: #8DB9E8;
   font-size: 20px;
   margin: 5px;
 }
@@ -176,18 +176,18 @@ body {
   align-items: center;
   gap: 15px;
   text-decoration: none;
-  color: #152519;
+  color: #101827;
   font-size: 18px;
   font-weight: bold;
   border-radius: 50px;
-  background: linear-gradient(120deg, #b99548, #f5dfa0, #c5a04e);
-  box-shadow: 0 7px 30px #d6b65f35;
+  background: linear-gradient(120deg, #8DB9E8, #8DB9E8, #8DB9E8);
+  box-shadow: 0 7px 30px #8DB9E835;
   transition: .3s;
 }
 
 .start-button:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 35px #d6b65f65;
+  box-shadow: 0 10px 35px #8DB9E865;
 }
 
 .start-arrow {
@@ -204,9 +204,9 @@ body {
 
 .welcome-features span {
   padding: 10px 13px;
-  border: 1px solid #d6b65f55;
+  border: 1px solid #8DB9E855;
   border-radius: 30px;
-  color: #e8d49b;
+  color: #8DB9E8;
   background: #ffffff08;
   font-size: 12px;
 }
@@ -215,13 +215,13 @@ body {
   position: absolute;
   bottom: 27px;
   z-index: 2;
-  color: #c5b783;
+  color: #8DB9E8;
   text-align: center;
   font-size: 12px;
 }
 
 .bottom-decoration span {
-  color: #d6b65f;
+  color: #8DB9E8;
   margin-right: 5px;
 }
 
@@ -238,10 +238,10 @@ body {
 
 @keyframes moonGlow {
   0%, 100% {
-    box-shadow: 0 0 25px #d6b65f20;
+    box-shadow: 0 0 25px #8DB9E820;
   }
   50% {
-    box-shadow: 0 0 45px #d6b65f55;
+    box-shadow: 0 0 45px #8DB9E855;
   }
 }
 
@@ -278,10 +278,10 @@ body {
 ===================================== */
 
 :root {
-  --welcome-gold: #e5c779;
-  --welcome-gold-light: #fff0bd;
-  --welcome-green: #0b3021;
-  --welcome-deep: #03130d;
+  --welcome-gold: #8DB9E8;
+  --welcome-gold-light: #8DB9E8;
+  --welcome-green: #101827;
+  --welcome-deep: #101827;
 }
 
 body {
@@ -294,7 +294,7 @@ body {
   background:
     radial-gradient(ellipse at 50% 25%,rgba(36,112,70,.42),transparent 48%),
     radial-gradient(ellipse at 0% 100%,rgba(185,145,62,.10),transparent 35%),
-    linear-gradient(145deg,#03130d,#0a2b1d 52%,#03130d);
+    linear-gradient(145deg,#101827,#101827 52%,#101827);
 }
 
 .welcome-page::before {
@@ -316,17 +316,17 @@ body {
 .stars {
   opacity: .75;
   background-image:
-    radial-gradient(2px 2px at 10% 20%,#f6dfa0 50%,transparent),
+    radial-gradient(2px 2px at 10% 20%,#8DB9E8 50%,transparent),
     radial-gradient(2px 2px at 85% 12%,#fff 50%,transparent),
-    radial-gradient(2px 2px at 75% 70%,#e5c779 50%,transparent),
+    radial-gradient(2px 2px at 75% 70%,#8DB9E8 50%,transparent),
     radial-gradient(2px 2px at 20% 85%,#fff 50%,transparent),
-    radial-gradient(3px 3px at 50% 45%,#e5c779 50%,transparent),
+    radial-gradient(3px 3px at 50% 45%,#8DB9E8 50%,transparent),
     radial-gradient(1px 1px at 35% 65%,#fff 50%,transparent);
   background-size: 320px 320px;
 }
 
 .glow {
-  background: #e4bd61;
+  background: #8DB9E8;
   filter: blur(120px);
   opacity: .16;
 }
@@ -344,7 +344,7 @@ body {
   color: var(--welcome-gold-light);
   border: 1px solid rgba(245,221,160,.75);
   background:
-    radial-gradient(circle at 50% 35%,#286344,#0a281b 75%);
+    radial-gradient(circle at 50% 35%,#1D2B40,#101827 75%);
   box-shadow:
     0 0 25px rgba(229,199,121,.20),
     0 0 75px rgba(229,199,121,.10),
@@ -376,7 +376,7 @@ body {
 .gold-line {
   width: 125px;
   height: 2px;
-  background: linear-gradient(90deg,transparent,#fff0bd,#bd954a,transparent);
+  background: linear-gradient(90deg,transparent,#8DB9E8,#8DB9E8,transparent);
   box-shadow: 0 0 15px rgba(229,199,121,.35);
 }
 
@@ -399,13 +399,13 @@ body {
 }
 
 .quran-verse p {
-  color: #fff0c5;
+  color: #8DB9E8;
   font-size: clamp(19px,5vw,28px);
-  text-shadow: 0 0 20px #e5c77920;
+  text-shadow: 0 0 20px #8DB9E820;
 }
 
 .quran-verse small {
-  color: #d8c89c;
+  color: #8DB9E8;
 }
 
 .verse-decoration {
@@ -419,10 +419,10 @@ body {
   min-height: 60px;
   width: min(100%,290px);
   padding: 15px 25px;
-  border: 1px solid #fff0bd;
+  border: 1px solid #8DB9E8;
   border-radius: 18px;
-  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
-  color: #14271b;
+  background: linear-gradient(120deg,#8DB9E8,#8DB9E8 48%,#8DB9E8);
+  color: #101827;
   box-shadow: 0 10px 35px rgba(207,169,87,.23);
   transition: transform .3s,box-shadow .3s;
 }
@@ -467,7 +467,7 @@ body {
   border: 1px solid rgba(229,199,121,.25);
   border-radius: 14px;
   background: rgba(255,255,255,.045);
-  color: #f0dfb1;
+  color: #8DB9E8;
   backdrop-filter: blur(8px);
   transition: .25s;
 }
