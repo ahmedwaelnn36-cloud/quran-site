@@ -788,3 +788,112 @@ body.menu-open {
     width: 320px;
   }
 }
+
+/* ===== Developer Contact Page ===== */
+
+.contact-page {
+  min-height: 100vh;
+  padding: 35px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at top, #174b36 0%, transparent 55%),
+    #071c16;
+}
+
+.developer-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px 24px;
+  background: linear-gradient(145deg, #103b2c, #09251c);
+  border: 1px solid #c9a85c;
+  border-radius: 24px;
+  box-shadow: 0 15px 45px #0007;
+  text-align: center;
+}
+
+.developer-icon {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #c9a85c;
+  border-radius: 50%;
+  color: #e6c779;
+  font-size: 45px;
+  background: #071c16;
+}
+
+.developer-label {
+  color: #d8bc75;
+  font-size: 14px;
+}
+
+.developer-card h1 {
+  color: #f0d58c;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.developer-line {
+  width: 75px;
+  height: 2px;
+  margin: 20px auto;
+  background: #c9a85c;
+}
+
+.developer-card h2 {
+  color: #fff;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.developer-card p {
+  color: #d3dfd8;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.developer-whatsapp,
+.developer-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .25s;
+}
+
+.developer-whatsapp {
+  background: #168b50;
+  color: white;
+  border: 1px solid #54d68a;
+}
+
+.developer-home {
+  background: #174433;
+  color: #f0d58c;
+  border: 1px solid #c9a85c;
+}
+
+.developer-whatsapp:hover,
+.developer-home:hover {
+  transform: translateY(-3px);
+  opacity: .9;
+}
+
+.developer-footer {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid #c9a85c55;
+  color: #d8bc75;
+  font-size: 13px;
+}
