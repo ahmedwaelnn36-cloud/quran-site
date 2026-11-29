@@ -670,3 +670,121 @@ button:focus-visible,
   min-width: 190px;
 }
 
+
+/* ===== Premium Side Navigation ===== */
+
+.menu-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 1001;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #c9a85c;
+  border-radius: 12px;
+  background: #0d3528;
+  color: #e6c779;
+  font-size: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px #0005;
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(300px, 85vw);
+  height: 100dvh;
+  z-index: 1003;
+  padding: 25px 18px;
+  background: linear-gradient(160deg, #0d3528, #061b15);
+  border-left: 2px solid #c9a85c;
+  box-shadow: -8px 0 30px #0006;
+  transform: translateX(110%);
+  transition: transform .3s ease;
+  visibility: hidden;
+}
+
+.side-menu.active {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.side-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #c9a85c66;
+}
+
+.side-menu-header h2 {
+  color: #e6c779;
+  font-size: 20px;
+}
+
+.menu-close {
+  background: #173f30;
+  color: #fff;
+  border: 1px solid #c9a85c;
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.side-menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 28px;
+}
+
+.side-menu-links a {
+  display: block;
+  padding: 15px;
+  text-align: right;
+  text-decoration: none;
+  color: #fff;
+  background: #174433;
+  border: 1px solid #c9a85c55;
+  border-radius: 12px;
+  transition: .2s;
+}
+
+.side-menu-links a:hover {
+  background: #245b42;
+  border-color: #e6c779;
+  transform: translateX(-4px);
+}
+
+.side-menu-footer {
+  margin-top: 35px;
+  color: #d9bd76;
+  font-size: 13px;
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1002;
+  background: #0009;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+}
+
+.menu-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .side-menu {
+    width: 320px;
+  }
+}
