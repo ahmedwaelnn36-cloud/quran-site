@@ -170,3 +170,170 @@
   color: #ffe6a0;
   text-shadow: 0 2px 5px #000;
 }
+
+/* =====================================
+   NOOR AL-QULUB - PREMIUM WALLPAPERS
+===================================== */
+
+.wallpapers-main {
+  max-width: 1200px;
+  padding: 30px 18px 55px;
+}
+
+.wallpapers-intro {
+  color: #e8d8ad;
+  line-height: 2.2;
+  text-align: center;
+}
+
+.wallpapers-grid {
+  gap: 24px;
+}
+
+.wallpaper-card {
+  position: relative;
+  padding: 12px;
+  border: 1px solid rgba(229,199,121,.28);
+  border-radius: 21px;
+  background: linear-gradient(
+    145deg,
+    rgba(24,76,53,.92),
+    rgba(5,31,21,.97)
+  );
+  box-shadow:
+    0 12px 35px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,.06);
+  transition: transform .3s ease, border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.wallpaper-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(229,199,121,.75);
+  box-shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+
+.wallpaper-image-box {
+  border-radius: 15px;
+  background: #061a12;
+}
+
+.wallpaper-image-box .wallpaper-preview {
+  border-radius: 15px;
+}
+
+.wallpaper-overlay {
+  border-radius: 15px;
+  background: linear-gradient(
+    to top,
+    rgba(2,17,11,.94),
+    rgba(2,17,11,.25) 55%,
+    transparent
+  );
+}
+
+.wallpaper-overlay h2 {
+  color: #fff0c5;
+  text-shadow: 0 3px 12px #000;
+}
+
+.wallpaper-overlay p {
+  color: #e8ce8b;
+  line-height: 1.8;
+}
+
+.wallpaper-card h3 {
+  color: #f3dfa9;
+  line-height: 1.8;
+}
+
+.wallpaper-download {
+  border: 1px solid #fff0bd;
+  border-radius: 14px;
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  box-shadow: 0 7px 20px rgba(207,169,87,.15);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.wallpaper-download:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(207,169,87,.28);
+}
+
+.wallpaper-categories {
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.wallpaper-category {
+  border: 1px solid rgba(229,199,121,.4);
+  border-radius: 14px;
+  background: linear-gradient(145deg,#17452f,#09271b);
+  color: #f3dfa9;
+  transition: .25s ease;
+}
+
+.wallpaper-category:hover {
+  border-color: #e5c779;
+  transform: translateY(-2px);
+}
+
+.wallpaper-category.active {
+  border-color: #fff0bd;
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  box-shadow: 0 6px 20px rgba(207,169,87,.2);
+}
+
+.wallpaper-load-more {
+  border: 1px solid #fff0bd;
+  border-radius: 15px;
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  box-shadow: 0 8px 25px rgba(207,169,87,.18);
+  transition: .25s ease;
+}
+
+.wallpaper-load-more:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(207,169,87,.3);
+}
+
+.wallpaper-category:focus-visible,
+.wallpaper-load-more:focus-visible,
+.wallpaper-download:focus-visible {
+  outline: 3px solid #fff0bd;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .wallpapers-main {
+    padding: 20px 12px 40px;
+  }
+
+  .wallpapers-grid {
+    gap: 13px;
+  }
+
+  .wallpaper-card {
+    padding: 8px;
+    border-radius: 16px;
+  }
+
+  .wallpaper-image-box,
+  .wallpaper-image-box .wallpaper-preview {
+    border-radius: 11px;
+  }
+
+  .wallpaper-category {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .wallpaper-download {
+    border-radius: 11px;
+  }
+}
+
+/* END PREMIUM WALLPAPERS */

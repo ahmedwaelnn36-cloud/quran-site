@@ -897,3 +897,470 @@ body.menu-open {
   color: #d8bc75;
   font-size: 13px;
 }
+
+/* =========================================
+   NOOR AL-QULUB - PREMIUM ISLAMIC REDESIGN
+========================================= */
+
+:root {
+  --emerald-deep: #041710;
+  --emerald: #0b3022;
+  --emerald-light: #164b35;
+  --gold: #d8b96c;
+  --gold-light: #f3dfaa;
+  --text-main: #f7f4e9;
+  --text-muted: #bdcbbf;
+  --glass: rgba(255,255,255,.045);
+  --gold-border: rgba(216,185,108,.28);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(32,105,69,.35), transparent 55%),
+    radial-gradient(circle at 100% 50%, rgba(191,153,72,.07), transparent 30%),
+    var(--emerald-deep);
+  color: var(--text-main);
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.9;
+}
+
+header {
+  position: relative;
+  padding: 35px 15px;
+  background: linear-gradient(135deg,#09251b,#164b35,#09251b);
+  border-bottom: 1px solid var(--gold-border);
+  box-shadow: 0 12px 40px #0005;
+}
+
+header::after {
+  content: "۞";
+  display: block;
+  color: var(--gold);
+  font-size: 23px;
+  margin-top: 8px;
+  opacity: .8;
+}
+
+header h1 {
+  color: var(--gold-light);
+  font-size: clamp(27px,5vw,39px);
+  text-shadow: 0 0 25px #d8b96c35;
+}
+
+header p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 55px 22px;
+  border: 1px solid var(--gold-border);
+  border-radius: 28px;
+  background:
+    radial-gradient(ellipse at center,rgba(34,105,67,.5),transparent 75%),
+    linear-gradient(145deg,#103b2a,#061b13);
+  box-shadow: 0 20px 55px #0005,inset 0 0 45px #d8b96c08;
+}
+
+.hero::before,
+.hero::after {
+  content: "۞";
+  position: absolute;
+  color: var(--gold);
+  opacity: .12;
+  font-size: 100px;
+  pointer-events: none;
+}
+
+.hero::before {
+  top: -25px;
+  right: 12px;
+}
+
+.hero::after {
+  bottom: -35px;
+  left: 12px;
+}
+
+.hero h2 {
+  color: var(--gold-light);
+  font-size: clamp(22px,4vw,32px);
+  line-height: 2;
+}
+
+.hero p {
+  color: #fff4d4;
+  font-size: clamp(17px,3vw,23px);
+  line-height: 2.3;
+}
+
+.hero span {
+  color: var(--gold);
+}
+
+main {
+  max-width: 1180px;
+  padding: 35px 18px;
+}
+
+main h2 {
+  color: var(--gold-light);
+  font-size: clamp(23px,4vw,30px);
+}
+
+.surah-search {
+  max-width: 650px;
+  margin: 25px auto 35px;
+  padding: 9px;
+  display: flex;
+  gap: 10px;
+  background: var(--glass);
+  border: 1px solid var(--gold-border);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #0003;
+}
+
+.surah-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  font: inherit;
+}
+
+.surah-search input::placeholder {
+  color: #9eafa2;
+}
+
+.surah-search button {
+  padding: 10px 17px;
+  border: 1px solid var(--gold-border);
+  border-radius: 12px;
+  background: linear-gradient(135deg,#d9bd79,#a88742);
+  color: #14271b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.surahs {
+  gap: 16px;
+}
+
+.surah {
+  position: relative;
+  min-height: 95px;
+  padding: 20px 12px;
+  border: 1px solid var(--gold-border);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg,rgba(25,83,55,.95),rgba(7,34,24,.98));
+  color: var(--gold-light);
+  box-shadow: 0 8px 24px #0003;
+  transition: .3s ease;
+}
+
+.surah:hover {
+  background: linear-gradient(145deg,#246b47,#103b29);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px #0005,0 0 18px #d8b96c16;
+  transform: translateY(-5px);
+}
+
+.verses {
+  background: rgba(10,39,27,.85);
+  border: 1px solid var(--gold-border);
+  border-radius: 22px;
+  box-shadow: 0 15px 40px #0004;
+}
+
+.verse {
+  color: #f7edcf;
+  border-bottom: 1px solid rgba(216,185,108,.16);
+}
+
+.verse-number {
+  color: var(--gold-light);
+  border-color: var(--gold);
+  background: rgba(216,185,108,.08);
+}
+
+.back {
+  background: linear-gradient(135deg,#f1d99b,#b38e45);
+  color: #14271b;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px #0003;
+}
+
+footer {
+  background: linear-gradient(135deg,#09251b,#103d2b);
+  border-top: 1px solid var(--gold-border);
+  color: var(--gold-light);
+}
+
+footer a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+
+.menu-toggle {
+  background: linear-gradient(135deg,#e5ca86,#a9843d);
+  color: #10251a;
+  border: 1px solid #f4dfa6;
+  box-shadow: 0 5px 20px #0005;
+}
+
+.side-menu {
+  background:
+    radial-gradient(circle at top right,#194a33,transparent 50%),
+    #061a12;
+  border-left: 1px solid var(--gold-border);
+  box-shadow: -15px 0 45px #0008;
+}
+
+.side-menu-header {
+  border-bottom: 1px solid var(--gold-border);
+}
+
+.side-menu-header h2,
+.side-menu-footer {
+  color: var(--gold-light);
+}
+
+.side-menu-links a {
+  background: rgba(255,255,255,.035);
+  border: 1px solid transparent;
+  border-radius: 13px;
+  color: #f4e6c2;
+  transition: .25s;
+}
+
+.side-menu-links a:hover {
+  background: rgba(216,185,108,.1);
+  border-color: var(--gold-border);
+  transform: translateX(-4px);
+}
+
+.menu-close {
+  color: var(--gold-light);
+  background: rgba(255,255,255,.08);
+}
+
+.developer-card {
+  background: linear-gradient(145deg,#103b2c,#061b13);
+  border-color: var(--gold-border);
+}
+
+@media (max-width: 600px) {
+  .hero {
+    margin: 20px 12px;
+    padding: 38px 15px;
+    border-radius: 20px;
+  }
+
+  .surah-search {
+    gap: 5px;
+    padding: 6px;
+  }
+
+  .surah-search input {
+    font-size: 13px;
+  }
+
+  .surah-search button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .surah {
+    min-height: 78px;
+    border-radius: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .surah,
+  .side-menu-links a {
+    transition: none;
+  }
+}
+
+/* END PREMIUM REDESIGN */
+
+/* =====================================
+   NOOR AL-QULUB - PREMIUM ADHKAR DESIGN
+===================================== */
+
+#adhkarSection {
+  max-width: 1050px;
+  margin: 30px auto;
+  padding: 25px 18px;
+  border: 1px solid rgba(229,199,121,.22);
+  border-radius: 24px;
+  background: linear-gradient(
+    145deg,
+    rgba(20,67,45,.65),
+    rgba(4,29,19,.82)
+  );
+  box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+#adhkarSection h2 {
+  color: #f3dfa9;
+  line-height: 1.8;
+  text-shadow: 0 0 20px rgba(229,199,121,.15);
+}
+
+.adhkar-intro {
+  color: #d8d9c3;
+  line-height: 2;
+}
+
+.adhkar-categories {
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.adhkar-category {
+  border: 1px solid rgba(229,199,121,.35);
+  border-radius: 14px;
+  background: linear-gradient(145deg,#17452f,#09271b);
+  color: #f3dfa9;
+  padding: 12px 18px;
+  transition: .25s ease;
+}
+
+.adhkar-category:hover {
+  transform: translateY(-3px);
+  border-color: #e5c779;
+}
+
+.adhkar-category.active {
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  border-color: #fff0bd;
+  box-shadow: 0 7px 22px rgba(207,169,87,.18);
+}
+
+.adhkar-list {
+  gap: 18px;
+}
+
+.adhkar-card {
+  padding: 22px 18px;
+  border: 1px solid rgba(229,199,121,.25);
+  border-radius: 19px;
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,.065),
+    rgba(255,255,255,.018)
+  );
+  box-shadow: 0 10px 28px rgba(0,0,0,.18);
+  transition: border-color .25s, transform .25s;
+}
+
+.adhkar-card:hover {
+  border-color: rgba(229,199,121,.55);
+  transform: translateY(-2px);
+}
+
+.adhkar-text {
+  color: #fff0cf;
+  line-height: 2.5;
+  font-size: 20px;
+}
+
+.adhkar-source {
+  color: #d8c58f;
+  line-height: 1.9;
+}
+
+.adhkar-target,
+.adhkar-counter {
+  color: #f3dfa9;
+}
+
+.adhkar-counter.completed {
+  color: #b8e4bd;
+}
+
+.adhkar-progress {
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255,255,255,.10);
+}
+
+.adhkar-progress-fill {
+  border-radius: 20px;
+  background: linear-gradient(90deg,#b58e45,#fff0bd);
+  box-shadow: 0 0 12px rgba(229,199,121,.3);
+}
+
+.adhkar-count-button,
+.adhkar-reset {
+  border-radius: 13px;
+  transition: .2s ease;
+}
+
+.adhkar-count-button {
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  border: 1px solid #fff0bd;
+}
+
+.adhkar-reset {
+  border: 1px solid rgba(229,199,121,.4);
+  background: rgba(255,255,255,.06);
+  color: #f3dfa9;
+}
+
+.adhkar-count-button:active,
+.adhkar-reset:active {
+  transform: scale(.96);
+}
+
+.adhkar-count-button:focus-visible,
+.adhkar-reset:focus-visible,
+.adhkar-category:focus-visible {
+  outline: 3px solid #fff0bd;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  #adhkarSection {
+    margin: 18px 10px;
+    padding: 18px 12px;
+    border-radius: 18px;
+  }
+
+  .adhkar-card {
+    padding: 17px 13px;
+    border-radius: 15px;
+  }
+
+  .adhkar-text {
+    font-size: 18px;
+    line-height: 2.3;
+  }
+
+  .adhkar-category {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+}
+
+/* END PREMIUM ADHKAR DESIGN */
