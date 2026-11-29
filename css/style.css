@@ -653,3 +653,20 @@ button:focus-visible,
   }
 }
 
+
+/* Home Page Navigation Links */
+.home-page-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px 12px;
+  margin: 15px auto;
+}
+
+.home-page-links .adhkar-page-link {
+  margin: 0;
+  min-width: 190px;
+}
+
