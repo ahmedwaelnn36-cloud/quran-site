@@ -118,3 +118,55 @@
   outline: 3px solid #f5dc91;
   outline-offset: 4px;
 }
+
+/* Real photo wallpapers */
+.wallpaper-image-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #071c16;
+}
+
+.wallpaper-image-box .wallpaper-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.wallpaper-card:hover .wallpaper-preview {
+  transform: scale(1.04);
+}
+
+.wallpaper-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 18px 10px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,.82),
+    rgba(0,0,0,.15) 55%,
+    transparent
+  );
+}
+
+.wallpaper-overlay h2 {
+  font-size: clamp(17px, 4vw, 25px);
+  line-height: 1.7;
+  text-shadow: 0 2px 5px #000;
+}
+
+.wallpaper-overlay p {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #ffe6a0;
+  text-shadow: 0 2px 5px #000;
+}
