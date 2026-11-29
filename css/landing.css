@@ -534,3 +534,79 @@ body {
 }
 
 /* END LUXURY WELCOME DESIGN */
+
+/* UNIFIED NAVY & SKY BLUE THEME */
+
+:root {
+  --welcome-gold: #8DB9E8;
+  --welcome-gold-light: #B9D7F5;
+  --welcome-green: #101827;
+  --welcome-deep: #101827;
+}
+
+body,
+.welcome-page {
+  background-color: #101827;
+  color: #ffffff;
+}
+
+.welcome-page {
+  background:
+    radial-gradient(ellipse at 50% 25%, #1D2B40 0%, transparent 52%),
+    radial-gradient(ellipse at 10% 90%, #263B56 0%, transparent 38%),
+    linear-gradient(145deg, #101827, #172338 55%, #101827);
+}
+
+.welcome-page::before,
+.welcome-page::after {
+  border-color: #8DB9E855;
+}
+
+.moon {
+  color: #B9D7F5;
+  border-color: #8DB9E8;
+  background: radial-gradient(circle at 50% 35%, #263B56, #101827 75%);
+  box-shadow: 0 0 30px #8DB9E835, 0 0 75px #8DB9E820;
+}
+
+.welcome-label,
+.welcome-content h1 strong,
+.verse-decoration,
+.bottom-decoration span {
+  color: #8DB9E8;
+}
+
+.gold-line {
+  background: linear-gradient(90deg, transparent, #8DB9E8, #B9D7F5, transparent);
+}
+
+.quran-verse {
+  border-color: #8DB9E855;
+  background: linear-gradient(135deg, #ffffff12, #ffffff05);
+}
+
+.quran-verse p {
+  color: #DCEBFA;
+}
+
+.quran-verse small {
+  color: #AFC7E0;
+}
+
+.start-button {
+  border-color: #B9D7F5;
+  background: linear-gradient(120deg, #527BA8, #8DB9E8 48%, #527BA8);
+  color: #101827;
+  box-shadow: 0 10px 35px #8DB9E835;
+}
+
+.welcome-features span {
+  border-color: #8DB9E855;
+  color: #DCEBFA;
+  background: #ffffff08;
+}
+
+.welcome-features span:hover {
+  border-color: #8DB9E8;
+  background: #8DB9E820;
+}
