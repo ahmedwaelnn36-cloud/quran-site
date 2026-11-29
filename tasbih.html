@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>المسبحة الإلكترونية | القرآن الكريم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tasbih.css">
+</head>
+<body>
+
+  <main class="tasbih-page">
+    <a href="index.html" class="tasbih-back">← العودة للرئيسية</a>
+
+    <header class="tasbih-header">
+      <div class="tasbih-symbol">۞</div>
+      <h1>المسبحة الإلكترونية</h1>
+      <p>وَاذْكُرُوا اللَّهَ كَثِيرًا</p>
+    </header>
+
+    <section class="tasbih-card">
+      <label for="dhikrSelect">اختر الذكر</label>
+      <select id="dhikrSelect">
+        <option>سبحان الله</option>
+        <option>الحمد لله</option>
+        <option>الله أكبر</option>
+        <option>أستغفر الله</option>
+        <option>لا إله إلا الله</option>
+        <option>اللهم صل وسلم على نبينا محمد</option>
+      </select>
+
+      <div class="tasbih-counter">
+        <span id="counter">0</span>
+        <small>عدد التسبيحات</small>
+      </div>
+
+      <button id="tasbihButton" class="tasbih-button" type="button">
+        <span>سَبِّحْ</span>
+        <small>اضغط للتسبيح</small>
+      </button>
+
+      <div class="tasbih-actions">
+        <button id="resetButton" type="button">تصفير العداد</button>
+        <button id="undoButton" type="button">تراجع</button>
+      </div>
+
+      <p class="tasbih-message" id="message">ابدأ ذكرك لله الآن 🤍</p>
+    </section>
+
+    <footer>اللهم اجعل ألسنتنا عامرة بذكرك</footer>
+  </main>
+
+  <script src="js/tasbih.js"></script>
+</body>
+</html>

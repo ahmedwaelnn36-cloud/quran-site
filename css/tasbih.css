@@ -1,0 +1,160 @@
+.tasbih-page {
+  min-height: 100vh;
+  padding: 25px 16px 35px;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(141,185,232,.13), transparent 38%),
+    linear-gradient(145deg, #101827, #17263b 55%, #101827);
+  color: #eef5ff;
+  font-family: inherit;
+  text-align: center;
+}
+
+.tasbih-back {
+  display: inline-block;
+  color: #a9c9ee;
+  text-decoration: none;
+  margin-bottom: 35px;
+}
+
+.tasbih-header {
+  margin-bottom: 28px;
+}
+
+.tasbih-symbol {
+  color: #8db9e8;
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.tasbih-header h1 {
+  font-size: 27px;
+  margin: 8px 0;
+  color: #f2f7ff;
+}
+
+.tasbih-header p {
+  color: #a9c9ee;
+  font-size: 17px;
+}
+
+.tasbih-card {
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+  padding: 28px 20px;
+  border: 1px solid rgba(141,185,232,.2);
+  border-radius: 25px;
+  background: rgba(255,255,255,.045);
+  box-shadow: 0 15px 45px rgba(0,0,0,.25);
+}
+
+.tasbih-card label {
+  display: block;
+  margin-bottom: 12px;
+  color: #c8dcf5;
+}
+
+.tasbih-card select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 13px;
+  border: 1px solid rgba(141,185,232,.3);
+  background: #1d2b40;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.tasbih-counter {
+  margin: 30px auto 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tasbih-counter span {
+  font-size: 65px;
+  font-weight: bold;
+  color: #a9c9ee;
+  font-variant-numeric: tabular-nums;
+}
+
+.tasbih-counter small {
+  color: #b8cce4;
+}
+
+.tasbih-button {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 7px solid rgba(141,185,232,.25);
+  background: linear-gradient(145deg, #29476b, #172b45);
+  color: white;
+  box-shadow: 0 12px 30px rgba(0,0,0,.3),
+              inset 0 2px 12px rgba(255,255,255,.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto;
+  transition: transform .15s, background .2s;
+}
+
+.tasbih-button:active {
+  transform: scale(.94);
+  background: #34577f;
+}
+
+.tasbih-button span {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.tasbih-button small {
+  color: #c8dcf5;
+}
+
+.tasbih-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.tasbih-actions button {
+  border: 1px solid rgba(141,185,232,.3);
+  background: rgba(141,185,232,.1);
+  color: #e5f0ff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tasbih-actions button:active {
+  background: rgba(141,185,232,.25);
+}
+
+.tasbih-message {
+  color: #a9c9ee;
+  margin-top: 24px;
+}
+
+.tasbih-page footer {
+  margin-top: 35px;
+  color: #91a9c5;
+  font-size: 14px;
+}
+
+@media (max-width: 400px) {
+  .tasbih-button {
+    width: 165px;
+    height: 165px;
+  }
+
+  .tasbih-counter span {
+    font-size: 55px;
+  }
+}
