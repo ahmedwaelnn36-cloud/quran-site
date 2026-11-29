@@ -74,3 +74,47 @@
     font-size: 14px;
   }
 }
+
+/* Wallpaper categories */
+.wallpaper-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.wallpaper-category {
+  padding: 12px 17px;
+  border: 1px solid #c9a44c;
+  border-radius: 30px;
+  background: #103b2c;
+  color: #f5df9c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wallpaper-category.active {
+  background: linear-gradient(135deg, #f5dc91, #c9a44c);
+  color: #10251d;
+}
+
+.wallpaper-load-more {
+  display: block;
+  margin: 25px auto;
+  padding: 14px 35px;
+  border: 1px solid #f5dc91;
+  border-radius: 30px;
+  background: #c9a44c;
+  color: #10251d;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wallpaper-category:focus-visible,
+.wallpaper-load-more:focus-visible,
+.wallpaper-download:focus-visible {
+  outline: 3px solid #f5dc91;
+  outline-offset: 4px;
+}
