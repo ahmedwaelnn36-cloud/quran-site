@@ -1505,3 +1505,42 @@ button:focus-visible,
 }
 
 /* END PREMIUM NAVY & SKY BLUE QURAN THEME */
+
+/* Sidebar Vertical Scrolling */
+.side-menu {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-height: 100dvh;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.side-menu-header {
+  flex-shrink: 0;
+}
+
+.side-menu-links {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #8DB9E8 transparent;
+  padding-bottom: 15px;
+}
+
+.side-menu-footer {
+  flex-shrink: 0;
+}
+
+.side-menu-links::-webkit-scrollbar {
+  width: 5px;
+}
+
+.side-menu-links::-webkit-scrollbar-thumb {
+  background: #8DB9E8;
+  border-radius: 10px;
+}
