@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:#fff;font-family:Arial,sans-serif;text-align:center;min-height:100vh}
+.extra-header{padding:25px 15px 30px;background:linear-gradient(145deg,#101827,#1D2B40);border-bottom:2px solid #8DB9E8}
+.extra-header h1{color:#8DB9E8;margin:18px 0 10px}
+.extra-header p{color:#ddd}
+.back-link{display:block;width:fit-content;color:#B9D7F5;text-decoration:none}
+.extra-container{max-width:750px;margin:auto;padding:20px 15px}
+.panel{background:#1D2B40;border:1px solid #263B56;border-radius:18px;padding:20px;margin:16px 0}
+button,input{font:inherit}
+button{background:#8DB9E8;color:#101827;border:0;border-radius:10px;padding:11px 17px;cursor:pointer;font-weight:bold}
+button:disabled{opacity:.5}
+input{width:100%;padding:13px;border-radius:10px;border:1px solid #8DB9E8;background:#101827;color:white;margin:12px 0}
+.muted{color:#bbb;font-size:14px;line-height:1.8}
+.big-number{font-size:38px;color:#B9D7F5;margin:15px}
+footer{padding:22px;color:#bbb}
+footer a{color:#8DB9E8}
+.names-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.name-card{background:#101827;border:1px solid #38516f;border-radius:13px;padding:13px;text-align:center}
+.name-card strong{display:block;color:#B9D7F5;font-size:21px;margin-bottom:8px}
+.name-card span{font-size:13px;color:#ddd;line-height:1.6}
+.calendar-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.calendar-top h2{font-size:19px;color:#B9D7F5}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:18px}
+.calendar-grid>div{min-width:0}
+.weekday{color:#8DB9E8;font-size:12px;padding:8px 0}
+.day{background:#101827;border:1px solid #344a65;border-radius:9px;min-height:60px;padding:7px 2px;font-size:13px}
+.day small{display:block;color:#B9D7F5;margin-top:5px;font-size:12px}
+.day.today{border:2px solid #8DB9E8;background:#263B56}
+.day.empty{background:transparent;border:0}
+.compass-wrap{width:260px;height:260px;max-width:80vw;max-height:80vw;margin:25px auto;border:7px solid #8DB9E8;border-radius:50%;position:relative;background:radial-gradient(circle,#263B56,#101827);display:grid;place-items:center}
+.compass-inner{font-size:24px;color:#B9D7F5}
+.needle{position:absolute;top:12px;left:50%;width:4px;height:105px;background:linear-gradient(#8DB9E8 50%,#fff 50%);transform-origin:50% 100%;transform:translateX(-50%) rotate(0deg);border-radius:5px}
+.kaaba{position:absolute;bottom:25px;font-size:25px}
+@media(max-width:420px){.names-grid{grid-template-columns:1fr}.day{min-height:52px;font-size:12px}.calendar-top h2{font-size:16px}.calendar-grid{gap:3px}}

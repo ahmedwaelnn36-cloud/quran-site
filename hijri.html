@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>التقويم الهجري | القرآن الكريم</title>
+<link rel="stylesheet" href="css/islamic-extra.css">
+</head>
+<body>
+<header class="extra-header">
+<a class="back-link" href="home.html">→ القرآن الكريم</a>
+<h1>🌙 التقويم الهجري</h1>
+<p>تابع التاريخ والشهور الهجرية</p>
+</header>
+<main class="extra-container">
+<section class="panel">
+<p class="muted">تاريخ اليوم</p>
+<div class="big-number" id="todayHijri">جارٍ التحميل...</div>
+<p id="todayGregorian" class="muted"></p>
+</section>
+<section class="panel">
+<div class="calendar-top">
+<button id="previousMonth" aria-label="الشهر السابق">❯</button>
+<h2 id="monthTitle">التقويم الهجري</h2>
+<button id="nextMonth" aria-label="الشهر التالي">❮</button>
+</div>
+<div class="calendar-grid" id="calendarGrid"></div>
+<p class="muted">يعرض التقويم الهجري وفق تقويم أم القرى المتاح في المتصفح. قد تختلف بداية الشهر والمناسبات حسب رؤية الهلال والبلد.</p>
+</section>
+<section class="panel">
+<h2>📌 مناسبات إسلامية مشهورة</h2>
+<p class="muted">1 محرم: بداية السنة الهجرية</p>
+<p class="muted">10 محرم: يوم عاشوراء</p>
+<p class="muted">12 ربيع الأول: تاريخ مشهور للمولد النبوي، وفيه خلاف</p>
+<p class="muted">27 رجب: تاريخ مشهور للإسراء والمعراج، مع وجود خلاف في تحديده</p>
+<p class="muted">1 رمضان: بداية شهر رمضان</p>
+<p class="muted">1 شوال: عيد الفطر</p>
+<p class="muted">9 ذو الحجة: يوم عرفة</p>
+<p class="muted">10 ذو الحجة: عيد الأضحى</p>
+</section>
+</main>
+<footer><a href="home.html">العودة للقرآن الكريم</a></footer>
+<script src="js/hijri.js"></script>
+</body>
+</html>

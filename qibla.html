@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>اتجاه القبلة | القرآن الكريم</title>
+<link rel="stylesheet" href="css/islamic-extra.css">
+</head>
+<body>
+<header class="extra-header">
+<a class="back-link" href="home.html">→ القرآن الكريم</a>
+<h1>🧭 اتجاه القبلة</h1>
+<p>اعرف اتجاه الكعبة المشرفة من موقعك</p>
+</header>
+<main class="extra-container">
+<section class="panel">
+<p id="qiblaStatus" class="muted">اضغط على الزر لتحديد موقعك وحساب اتجاه القبلة</p>
+<div class="compass-wrap" aria-label="بوصلة اتجاه القبلة">
+<div class="needle" id="needle"></div>
+<div class="compass-inner">N</div>
+<div class="kaaba">🕋</div>
+</div>
+<div class="big-number" id="qiblaAngle">--°</div>
+<p>زاوية القبلة من اتجاه الشمال الحقيقي</p>
+<button id="locateButton">تحديد موقعي وحساب القبلة</button>
+<button id="compassButton" hidden>تشغيل البوصلة</button>
+<p class="muted">تحتاج هذه الميزة إلى إذن الموقع. حساس البوصلة غير متاح في جميع الهواتف أو المتصفحات. استخدم الصفحة عبر HTTPS.</p>
+</section>
+</main>
+<footer><a href="home.html">العودة للقرآن الكريم</a></footer>
+<script src="js/qibla.js"></script>
+</body>
+</html>
