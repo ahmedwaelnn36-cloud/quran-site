@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #101827;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.prayer-header {
+  padding: 25px 15px 35px;
+  background: linear-gradient(145deg, #101827, #1D2B40);
+  border-bottom: 2px solid #8DB9E8;
+}
+
+.back-link {
+  display: block;
+  width: fit-content;
+  color: #B9D7F5;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.header-icon {
+  font-size: 45px;
+  color: #8DB9E8;
+  margin-bottom: 10px;
+}
+
+.prayer-header h1 {
+  color: #8DB9E8;
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.prayer-header p {
+  color: #ddd;
+}
+
+.prayer-container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 20px 15px;
+}
+
+.location-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #1D2B40;
+  border: 1px solid #263B56;
+  border-radius: 15px;
+  text-align: right;
+}
+
+.location-card > span {
+  font-size: 25px;
+}
+
+.location-card div {
+  flex: 1;
+}
+
+.location-card strong,
+.location-card small {
+  display: block;
+}
+
+.location-card strong {
+  color: #B9D7F5;
+  margin-bottom: 6px;
+}
+
+.location-card small {
+  color: #aaa;
+}
+
+.location-card button {
+  background: #263B56;
+  color: #B9D7F5;
+  border: 1px solid #8DB9E8;
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-size: 22px;
+}
+
+.next-prayer {
+  margin-top: 20px;
+  padding: 30px 15px;
+  border: 1px solid #8DB9E8;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #1D2B40, #101827);
+}
+
+.next-prayer p {
+  color: #B9D7F5;
+}
+
+.next-prayer h2 {
+  color: #8DB9E8;
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+#nextPrayerTime {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #fff;
+}
+
+.countdown-label {
+  margin-top: 20px;
+}
+
+.countdown {
+  font-size: 30px;
+  color: #8DB9E8;
+  font-weight: bold;
+  margin-top: 12px;
+  direction: ltr;
+}
+
+.date-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.date-card div {
+  padding: 18px 8px;
+  background: #1D2B40;
+  border: 1px solid #263B56;
+  border-radius: 14px;
+}
+
+.date-card span,
+.date-card strong {
+  display: block;
+}
+
+.date-card span {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.date-card strong {
+  color: #B9D7F5;
+  font-size: 15px;
+}
+
+.times-section {
+  margin-top: 25px;
+}
+
+.times-section h2 {
+  color: #8DB9E8;
+  margin-bottom: 18px;
+}
+
+.prayer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prayer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px;
+  background: #1D2B40;
+  border: 1px solid #263B56;
+  border-radius: 13px;
+  transition: .2s;
+}
+
+.prayer-row span {
+  font-size: 17px;
+}
+
+.prayer-row strong {
+  color: #B9D7F5;
+  font-size: 19px;
+  direction: ltr;
+}
+
+.prayer-row.active {
+  background: #263B56;
+  border: 1px solid #8DB9E8;
+  box-shadow: 0 0 15px rgba(141,185,232,.15);
+}
+
+.prayer-row.active strong {
+  color: #fff;
+}
+
+.notification-card {
+  margin-top: 25px;
+  padding: 20px;
+  background: #1D2B40;
+  border: 1px solid #263B56;
+  border-radius: 15px;
+}
+
+.notification-card h3 {
+  color: #8DB9E8;
+  margin-bottom: 10px;
+}
+
+.notification-card p {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.notification-card button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #8DB9E8;
+  color: #101827;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.notification-card small {
+  display: block;
+  margin-top: 12px;
+  color: #B9D7F5;
+}
+
+.status-message {
+  color: #B9D7F5;
+  margin: 20px 0;
+  line-height: 1.8;
+}
+
+.source-note {
+  color: #999;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+footer {
+  padding: 25px 10px;
+  background: #1D2B40;
+  border-top: 1px solid #263B56;
+  line-height: 2;
+}
+
+footer p {
+  color: #B9D7F5;
+}
+
+footer a {
+  color: #8DB9E8;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+@media (max-width: 380px) {
+  .countdown {
+    font-size: 25px;
+  }
+
+  .prayer-header h1 {
+    font-size: 23px;
+  }
+
+  .date-card strong {
+    font-size: 13px;
+  }
+}

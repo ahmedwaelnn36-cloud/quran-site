@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>مواقيت الصلاة | القرآن الكريم</title>
+  <link rel="stylesheet" href="css/prayer.css">
+  <script data-goatcounter="https://quran-site-stats.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header class="prayer-header">
+  <a class="back-link" href="home.html">→ القرآن الكريم</a>
+  <div class="header-icon">☪</div>
+  <h1>مواقيت الصلاة</h1>
+  <p>الصلاة نور وطمأنينة للقلوب</p>
+</header>
+
+<main class="prayer-container">
+
+  <section class="location-card">
+    <span>📍</span>
+    <div>
+      <strong>القاهرة، مصر</strong>
+      <small>رابطة العالم الإسلامي (MWL)</small>
+    </div>
+    <button id="refreshButton" aria-label="تحديث المواقيت">↻</button>
+  </section>
+
+  <section class="next-prayer">
+    <p>الصلاة القادمة</p>
+    <h2 id="nextPrayerName">جاري التحميل...</h2>
+    <div id="nextPrayerTime">--:--</div>
+    <p class="countdown-label">الوقت المتبقي للصلاة</p>
+    <div id="countdown" class="countdown">--:--:--</div>
+  </section>
+
+  <section class="date-card">
+    <div>
+      <span>التاريخ الميلادي</span>
+      <strong id="gregorianDate">--</strong>
+    </div>
+    <div>
+      <span>التاريخ الهجري</span>
+      <strong id="hijriDate">--</strong>
+    </div>
+  </section>
+
+  <section class="times-section">
+    <h2>🕌 مواقيت الصلوات اليوم</h2>
+
+    <div class="prayer-list">
+      <div class="prayer-row" id="row-Fajr">
+        <span>🌅 الفجر</span>
+        <strong id="time-Fajr">--:--</strong>
+      </div>
+      <div class="prayer-row" id="row-Dhuhr">
+        <span>☀️ الظهر</span>
+        <strong id="time-Dhuhr">--:--</strong>
+      </div>
+      <div class="prayer-row" id="row-Asr">
+        <span>🌤️ العصر</span>
+        <strong id="time-Asr">--:--</strong>
+      </div>
+      <div class="prayer-row" id="row-Maghrib">
+        <span>🌇 المغرب</span>
+        <strong id="time-Maghrib">--:--</strong>
+      </div>
+      <div class="prayer-row" id="row-Isha">
+        <span>🌙 العشاء</span>
+        <strong id="time-Isha">--:--</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="notification-card">
+    <div>
+      <h3>🔔 تنبيهات الصلاة</h3>
+      <p>فعّل إشعارات المتصفح لتنبيهك عند دخول وقت الصلاة أثناء فتح الصفحة.</p>
+    </div>
+    <button id="notificationButton">تفعيل التنبيهات</button>
+    <small id="notificationStatus"></small>
+  </section>
+
+  <p id="loadingMessage" class="status-message">جاري جلب مواقيت الصلاة...</p>
+  <p class="source-note">المصدر: AlAdhan API — طريقة الحساب MWL. قد تختلف المواقيت قليلاً عن جدول المسجد المحلي.</p>
+
+</main>
+
+<footer>
+  <p>اللهم اجعلنا من المحافظين على الصلاة ❤️</p>
+  <a href="home.html">العودة إلى القرآن الكريم</a>
+</footer>
+
+<script src="js/prayer.js"></script>
+</body>
+</html>
