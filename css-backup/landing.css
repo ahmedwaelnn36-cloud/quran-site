@@ -1,0 +1,536 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #061a14;
+  color: #fff;
+}
+
+.welcome-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px 85px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #174a35 0%, transparent 55%),
+    linear-gradient(145deg, #061a14, #0b3022 55%, #04140f);
+}
+
+.welcome-page::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid #c9a85c55;
+  border-radius: 22px;
+  pointer-events: none;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: .6;
+  background-image:
+    radial-gradient(2px 2px at 15% 20%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 80% 15%, #fff 50%, transparent),
+    radial-gradient(2px 2px at 90% 55%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 25% 75%, #fff 50%, transparent),
+    radial-gradient(2px 2px at 70% 85%, #e9d18b 50%, transparent),
+    radial-gradient(2px 2px at 45% 10%, #fff 50%, transparent);
+  background-size: 280px 280px;
+  animation: starsMove 15s linear infinite;
+}
+
+.glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: #d5ad4b;
+  filter: blur(110px);
+  opacity: .12;
+}
+
+.glow-one {
+  top: 5%;
+  right: -100px;
+}
+
+.glow-two {
+  bottom: 5%;
+  left: -100px;
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  animation: welcomeAppear 1.2s ease both;
+}
+
+.moon {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 27px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid #d6b65f;
+  background: linear-gradient(145deg, #194b35, #071c14);
+  color: #edcf80;
+  font-size: 62px;
+  box-shadow: 0 0 35px #d6b65f30;
+  animation: moonGlow 3s ease-in-out infinite;
+}
+
+.welcome-label {
+  color: #d9bc76;
+  font-size: 13px;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.welcome-label span {
+  width: 30px;
+  height: 1px;
+  background: #d9bc76;
+}
+
+.welcome-content h1 {
+  font-size: clamp(27px, 7vw, 43px);
+  line-height: 1.8;
+  color: #fff;
+}
+
+.welcome-content h1 strong {
+  display: block;
+  color: #e8c976;
+  font-weight: bold;
+  text-shadow: 0 0 25px #d6b65f30;
+}
+
+.gold-line {
+  width: 90px;
+  height: 2px;
+  margin: 20px auto;
+  background: linear-gradient(90deg, transparent, #e6c779, transparent);
+}
+
+.welcome-description {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #d2ded6;
+  font-size: 15px;
+  line-height: 2.2;
+}
+
+.quran-verse {
+  margin: 30px auto;
+  padding: 20px 12px;
+  border-top: 1px solid #d6b65f55;
+  border-bottom: 1px solid #d6b65f55;
+  background: #ffffff08;
+  border-radius: 12px;
+}
+
+.quran-verse p {
+  color: #f2d993;
+  font-size: clamp(18px, 5vw, 25px);
+  line-height: 1.9;
+}
+
+.quran-verse small {
+  display: block;
+  margin-top: 12px;
+  color: #c5cfc8;
+}
+
+.verse-decoration {
+  display: block;
+  color: #d6b65f;
+  font-size: 20px;
+  margin: 5px;
+}
+
+.start-button {
+  width: min(100%, 260px);
+  margin: 28px auto;
+  padding: 16px 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+  color: #152519;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50px;
+  background: linear-gradient(120deg, #b99548, #f5dfa0, #c5a04e);
+  box-shadow: 0 7px 30px #d6b65f35;
+  transition: .3s;
+}
+
+.start-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #d6b65f65;
+}
+
+.start-arrow {
+  font-size: 24px;
+}
+
+.welcome-features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.welcome-features span {
+  padding: 10px 13px;
+  border: 1px solid #d6b65f55;
+  border-radius: 30px;
+  color: #e8d49b;
+  background: #ffffff08;
+  font-size: 12px;
+}
+
+.bottom-decoration {
+  position: absolute;
+  bottom: 27px;
+  z-index: 2;
+  color: #c5b783;
+  text-align: center;
+  font-size: 12px;
+}
+
+.bottom-decoration span {
+  color: #d6b65f;
+  margin-right: 5px;
+}
+
+@keyframes welcomeAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes moonGlow {
+  0%, 100% {
+    box-shadow: 0 0 25px #d6b65f20;
+  }
+  50% {
+    box-shadow: 0 0 45px #d6b65f55;
+  }
+}
+
+@keyframes starsMove {
+  from { transform: translateY(0); }
+  to { transform: translateY(-30px); }
+}
+
+@media (max-width: 400px) {
+  .welcome-page {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .welcome-features {
+    gap: 7px;
+  }
+
+  .welcome-features span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* =====================================
+   NOOR AL-QULUB - LUXURY WELCOME DESIGN
+===================================== */
+
+:root {
+  --welcome-gold: #e5c779;
+  --welcome-gold-light: #fff0bd;
+  --welcome-green: #0b3021;
+  --welcome-deep: #03130d;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: var(--welcome-deep);
+}
+
+.welcome-page {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(36,112,70,.42),transparent 48%),
+    radial-gradient(ellipse at 0% 100%,rgba(185,145,62,.10),transparent 35%),
+    linear-gradient(145deg,#03130d,#0a2b1d 52%,#03130d);
+}
+
+.welcome-page::before {
+  inset: 12px;
+  border: 1px solid rgba(229,199,121,.38);
+  border-radius: 28px;
+  box-shadow: inset 0 0 55px rgba(229,199,121,.035);
+}
+
+.welcome-page::after {
+  content: "";
+  position: absolute;
+  inset: 25px;
+  border: 1px solid rgba(229,199,121,.10);
+  border-radius: 22px;
+  pointer-events: none;
+}
+
+.stars {
+  opacity: .75;
+  background-image:
+    radial-gradient(2px 2px at 10% 20%,#f6dfa0 50%,transparent),
+    radial-gradient(2px 2px at 85% 12%,#fff 50%,transparent),
+    radial-gradient(2px 2px at 75% 70%,#e5c779 50%,transparent),
+    radial-gradient(2px 2px at 20% 85%,#fff 50%,transparent),
+    radial-gradient(3px 3px at 50% 45%,#e5c779 50%,transparent),
+    radial-gradient(1px 1px at 35% 65%,#fff 50%,transparent);
+  background-size: 320px 320px;
+}
+
+.glow {
+  background: #e4bd61;
+  filter: blur(120px);
+  opacity: .16;
+}
+
+.welcome-content {
+  max-width: 720px;
+  padding: 25px 15px;
+}
+
+.moon {
+  width: 118px;
+  height: 118px;
+  margin-bottom: 30px;
+  font-size: 70px;
+  color: var(--welcome-gold-light);
+  border: 1px solid rgba(245,221,160,.75);
+  background:
+    radial-gradient(circle at 50% 35%,#286344,#0a281b 75%);
+  box-shadow:
+    0 0 25px rgba(229,199,121,.20),
+    0 0 75px rgba(229,199,121,.10),
+    inset 0 0 25px rgba(255,255,255,.07);
+}
+
+.welcome-label {
+  color: var(--welcome-gold);
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.welcome-label span {
+  width: 42px;
+  background: linear-gradient(90deg,transparent,var(--welcome-gold));
+}
+
+.welcome-content h1 {
+  font-size: clamp(30px,7vw,49px);
+  line-height: 1.9;
+  text-shadow: 0 5px 30px #0008;
+}
+
+.welcome-content h1 strong {
+  color: var(--welcome-gold-light);
+  text-shadow: 0 0 35px rgba(229,199,121,.25);
+}
+
+.gold-line {
+  width: 125px;
+  height: 2px;
+  background: linear-gradient(90deg,transparent,#fff0bd,#bd954a,transparent);
+  box-shadow: 0 0 15px rgba(229,199,121,.35);
+}
+
+.welcome-description {
+  color: #dce9df;
+  font-size: 16px;
+  line-height: 2.4;
+}
+
+.quran-verse {
+  position: relative;
+  max-width: 560px;
+  padding: 25px 18px;
+  margin: 35px auto;
+  border: 1px solid rgba(229,199,121,.30);
+  border-radius: 20px;
+  background: linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.018));
+  box-shadow: 0 15px 40px #0003,inset 0 0 25px #ffffff08;
+  backdrop-filter: blur(12px);
+}
+
+.quran-verse p {
+  color: #fff0c5;
+  font-size: clamp(19px,5vw,28px);
+  text-shadow: 0 0 20px #e5c77920;
+}
+
+.quran-verse small {
+  color: #d8c89c;
+}
+
+.verse-decoration {
+  color: var(--welcome-gold);
+  font-size: 25px;
+}
+
+.start-button {
+  position: relative;
+  overflow: hidden;
+  min-height: 60px;
+  width: min(100%,290px);
+  padding: 15px 25px;
+  border: 1px solid #fff0bd;
+  border-radius: 18px;
+  background: linear-gradient(120deg,#a77e32,#f3dda0 48%,#b58e45);
+  color: #14271b;
+  box-shadow: 0 10px 35px rgba(207,169,87,.23);
+  transition: transform .3s,box-shadow .3s;
+}
+
+.start-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg,transparent,#ffffff80,transparent);
+  transform: skewX(-25deg);
+  transition: left .7s;
+}
+
+.start-button:hover::before {
+  left: 140%;
+}
+
+.start-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(207,169,87,.38);
+}
+
+.start-button span {
+  position: relative;
+  z-index: 1;
+}
+
+.start-arrow {
+  font-size: 27px;
+}
+
+.welcome-features {
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.welcome-features span {
+  padding: 11px 17px;
+  border: 1px solid rgba(229,199,121,.25);
+  border-radius: 14px;
+  background: rgba(255,255,255,.045);
+  color: #f0dfb1;
+  backdrop-filter: blur(8px);
+  transition: .25s;
+}
+
+.welcome-features span:hover {
+  border-color: var(--welcome-gold);
+  background: rgba(229,199,121,.10);
+  transform: translateY(-3px);
+}
+
+.bottom-decoration {
+  color: #c8c5a8;
+  letter-spacing: .3px;
+}
+
+.bottom-decoration span {
+  color: var(--welcome-gold);
+}
+
+@media (max-width: 600px) {
+  .welcome-page {
+    padding: 45px 18px 90px;
+  }
+
+  .welcome-page::before {
+    inset: 8px;
+    border-radius: 20px;
+  }
+
+  .welcome-page::after {
+    inset: 17px;
+    border-radius: 15px;
+  }
+
+  .moon {
+    width: 98px;
+    height: 98px;
+    font-size: 58px;
+    margin-bottom: 23px;
+  }
+
+  .welcome-content {
+    padding: 15px 5px;
+  }
+
+  .welcome-description {
+    font-size: 14px;
+  }
+
+  .quran-verse {
+    padding: 20px 10px;
+    margin: 25px auto;
+  }
+
+  .welcome-features span {
+    font-size: 11px;
+    padding: 9px 11px;
+  }
+
+  .bottom-decoration {
+    bottom: 19px;
+    font-size: 10px;
+  }
+}
+
+/* END LUXURY WELCOME DESIGN */
