@@ -1,0 +1,122 @@
+/* Quran Audio Library */
+.audio-library {
+  margin: 25px auto;
+  padding: 22px;
+  max-width: 850px;
+  background: linear-gradient(145deg, #101827, #1D2B40);
+  border: 1px solid #8DB9E8;
+  border-radius: 20px;
+  color: #B9D7F5;
+  box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+
+.audio-library h2 {
+  color: #8DB9E8;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.audio-description {
+  text-align: center;
+  margin-bottom: 22px;
+  opacity: .85;
+}
+
+.audio-controls {
+  display: grid;
+  gap: 14px;
+}
+
+.audio-controls label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.audio-controls select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #8DB9E8;
+  border-radius: 10px;
+  background: #1D2B40;
+  color: white;
+  font-size: 15px;
+}
+
+.audio-now-playing {
+  text-align: center;
+  padding: 15px;
+  margin-top: 18px;
+  background: #263B56;
+  border-radius: 12px;
+}
+
+.audio-now-playing h3 {
+  color: #8DB9E8;
+  margin: 5px;
+}
+
+.audio-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 20px 0;
+}
+
+.audio-buttons button {
+  border: 1px solid #8DB9E8;
+  background: #263B56;
+  color: white;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.audio-buttons #audioPlay {
+  width: 62px;
+  height: 62px;
+  background: #8DB9E8;
+  color: #101827;
+  font-size: 25px;
+}
+
+.audio-progress {
+  width: 100%;
+  accent-color: #8DB9E8;
+  cursor: pointer;
+}
+
+.audio-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.audio-volume {
+  width: 100%;
+  accent-color: #8DB9E8;
+}
+
+.audio-status {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 12px;
+  min-height: 20px;
+}
+
+.audio-library button:focus-visible,
+.audio-library select:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+@media(max-width:480px) {
+  .audio-library {
+    padding: 16px;
+    margin: 18px 10px;
+  }
+}
