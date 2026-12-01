@@ -1544,3 +1544,108 @@ button:focus-visible,
   background: #8DB9E8;
   border-radius: 10px;
 }
+
+/* ===== Quran Bookmarks ===== */
+.bookmark-panel {
+  margin: 20px auto;
+  padding: 18px;
+  width: min(100%, 900px);
+  background: linear-gradient(145deg, #1D2B40, #101827);
+  border: 1px solid rgba(141, 185, 232, 0.35);
+  border-radius: 16px;
+  color: #B9D7F5;
+  box-sizing: border-box;
+}
+
+.bookmark-panel h2 {
+  color: #B9D7F5;
+  margin-top: 0;
+}
+
+.bookmark-action {
+  background: #263B56;
+  color: #fff;
+  border: 1px solid #8DB9E8;
+  border-radius: 10px;
+  padding: 11px 18px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+#savedVerses {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #B9D7F5;
+}
+
+.saved-verse-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(141, 185, 232, 0.09);
+  border: 1px solid rgba(141, 185, 232, 0.2);
+  border-radius: 10px;
+}
+
+.saved-verse-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.saved-verse-item button {
+  background: #263B56;
+  color: #B9D7F5;
+  border: 1px solid #8DB9E8;
+  border-radius: 8px;
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+.bookmark-verse-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-inline-start: 8px;
+  border: 1px solid #8DB9E8;
+  border-radius: 50%;
+  background: #1D2B40;
+  color: #B9D7F5;
+  font-size: 20px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.bookmark-verse-button.is-bookmarked {
+  color: #FFD76A;
+  border-color: #FFD76A;
+}
+
+.bookmark-action:active,
+.saved-verse-item button:active,
+.bookmark-verse-button:active {
+  transform: scale(0.96);
+}
+
+@media (max-width: 600px) {
+  .bookmark-panel {
+    padding: 13px;
+  }
+
+  .saved-verse-item {
+    align-items: flex-start;
+  }
+
+  .saved-verse-info {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* ===== End Quran Bookmarks ===== */
