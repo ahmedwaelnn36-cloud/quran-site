@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>المكتبة الصوتية | القرآن الكريم</title>
+<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/audio.css?v=1">
+<script data-goatcounter="https://quran-site-stats.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🎧 المكتبة الصوتية</h1>
+  <p>استمع إلى القرآن الكريم بأصوات قرّائك المفضلين</p>
+</header>
+
+<main>
+  <a href="home.html" class="back">→ الرجوع إلى القرآن الكريم</a>
+  <section class="audio-library" id="audioLibrary">
+  <h2>🎧 المكتبة الصوتية للقرآن الكريم</h2>
+  <p class="audio-description">استمع إلى القرآن الكريم بأصوات قرّائك المفضلين</p>
+  <div class="audio-controls">
+    <div>
+      <label for="audioReciter">اختر القارئ</label>
+      <select id="audioReciter"><option value="">جاري التحميل...</option></select>
+    </div>
+    <div>
+      <label for="audioSurah">اختر السورة</label>
+      <select id="audioSurah"><option value="">جاري التحميل...</option></select>
+    </div>
+  </div>
+  <div class="audio-now-playing">
+    <span>تستمع الآن إلى</span>
+    <h3 id="audioCurrentSurah">القرآن الكريم</h3>
+  </div>
+  <div class="audio-buttons">
+    <button id="audioPrevious" type="button">⏮</button>
+    <button id="audioPlay" type="button">▶</button>
+    <button id="audioNext" type="button">⏭</button>
+  </div>
+  <audio id="quranAudio" preload="none"></audio>
+  <input type="range" id="audioProgress" class="audio-progress" min="0" max="100" value="0">
+  <div class="audio-time">
+    <span id="audioCurrentTime">00:00</span>
+    <span id="audioDuration">00:00</span>
+  </div>
+  <div id="audioStatus" class="audio-status">جاري تجهيز المكتبة الصوتية...</div>
+</section>
+</main>
+
+<footer>
+  <p>اللهم اجعل القرآن ربيع قلوبنا ❤️</p>
+  <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script src="js/audio.js"></script>
+</body>
+</html>
